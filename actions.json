@@ -1,16 +1,49 @@
 {
-  "generated_at": "2026-11-29T04:14:46.798569",
-  "reference_date": "2026-11-28",
+  "generated_at": "2026-11-30T04:15:08.733440",
+  "reference_date": "2026-11-29",
   "actions": [
+    {
+      "type": "high_spending",
+      "priority": "high",
+      "title": "🔴 HOTEL E VILLAGGI PER FAMIGLIE - ADS · spesa anomala alta",
+      "platform": "Meta",
+      "account_id": "343882111507930",
+      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=343882111507930",
+      "details": "Spesa 53,17 € ieri vs media 7gg 39,58 € (+34,3%)",
+      "reference_date": "2026-11-29",
+      "reference_date_label": "29 nov 2026"
+    },
+    {
+      "type": "high_spending",
+      "priority": "high",
+      "title": "🔴 Tenuta Montemagno Relais · spesa anomala alta",
+      "platform": "Meta",
+      "account_id": "752450855779035",
+      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=752450855779035",
+      "details": "Spesa 52,27 € ieri vs media 7gg 33,31 € (+56,9%)",
+      "reference_date": "2026-11-29",
+      "reference_date_label": "29 nov 2026"
+    },
+    {
+      "type": "new_fermo",
+      "priority": "high",
+      "title": "⚫ L&A Booty Srl · nuovo account fermo",
+      "platform": "Meta",
+      "account_id": "404633425550941",
+      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=404633425550941",
+      "details": "Spending 0 ieri, media 7gg precedente 52,47 €. Da verificare.",
+      "reference_date": "2026-11-29",
+      "reference_date_label": "29 nov 2026"
+    },
     {
       "type": "spending_anomaly",
       "priority": "high",
-      "title": "Alert spending — 28/11/2026",
-      "details": "1 zero + 13 high",
-      "reference_date": "2026-11-28",
-      "reference_date_label": "28 nov 2026",
+      "title": "Alert spending — 29/11/2026",
+      "details": "2 zero + 16 high",
+      "reference_date": "2026-11-29",
+      "reference_date_label": "29 nov 2026",
       "slack_target": "C0B2RE5KSHG",
-      "slack_template": ":rotating_light: *Check spending — 28/11/2026*\n*Top alert:*\n• :zap: Magari Estates Hotel (Meta) — 0,00 € (storico 6,10 €) · _Causa da verificare_\n• :fire: Hotel Stendhal // ADS (Meta) — 132,46 € (+23,6%)\n• :fire: Ciccio + Sorriso ADV (Meta) — 103,40 € (+9,6%)\n_+ 11 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-11-28|:link: Apri dashboard →>",
+      "slack_template": ":rotating_light: *Check spending — 29/11/2026*\n*Top alert:*\n• :zap: L&A Booty Srl (Meta) — 0,00 € (storico 52,47 €) · _Causa da verificare_\n• :zap: Magari Estates Hotel (Meta) — 0,00 € (storico 2,29 €) · _Causa da verificare_\n• :fire: Ciccio + Sorriso ADV (Meta) — 120,07 € (+25,1%)\n_+ 15 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-11-29|:link: Apri dashboard →>",
       "skip_if_quiet": false
     }
   ]
