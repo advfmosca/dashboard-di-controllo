@@ -1,54 +1,50 @@
 {
-  "generated_at": "2026-12-01T04:15:11.515084",
-  "reference_date": "2026-11-30",
+  "generated_at": "2026-12-02T04:15:27.419063",
+  "reference_date": "2026-12-01",
   "actions": [
     {
       "type": "high_spending",
       "priority": "high",
-      "title": "🔴 BRORA ADV · spesa anomala alta",
+      "title": "🔴 Ciccio + Sorriso ADV · spesa anomala alta",
       "platform": "Meta",
-      "account_id": "508414914703199",
-      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=508414914703199",
-      "details": "Spesa 66,09 € ieri vs media 7gg 50,03 € (+32,1%)",
-      "reference_date": "2026-11-30",
-      "reference_date_label": "30 nov 2026"
+      "account_id": "421004342260012",
+      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=421004342260012",
+      "details": "Spesa 128,47 € ieri vs media 7gg 97,65 € (+31,6%)",
+      "reference_date": "2026-12-01",
+      "reference_date_label": "1 dic 2026"
+    },
+    {
+      "type": "high_spending",
+      "priority": "high",
+      "title": "🔴 Hotel Lunetta · spesa anomala alta",
+      "platform": "Meta",
+      "account_id": "687349689221880",
+      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=687349689221880",
+      "details": "Spesa 53,16 € ieri vs media 7gg 30,92 € (+72,0%)",
+      "reference_date": "2026-12-01",
+      "reference_date_label": "1 dic 2026"
     },
     {
       "type": "new_fermo",
       "priority": "high",
-      "title": "⚫ ADV Helios - Rodi · nuovo account fermo",
+      "title": "⚫ Mario Festa · nuovo account fermo",
       "platform": "Meta",
-      "account_id": "1515205043021222",
-      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1515205043021222",
-      "details": "Spending 0 ieri, media 7gg precedente 34,37 €. Da verificare.",
-      "reference_date": "2026-11-30",
-      "reference_date_label": "30 nov 2026"
+      "account_id": "846711379200435",
+      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=846711379200435",
+      "details": "Spending 0 ieri, media 7gg precedente 8,65 €. Da verificare.",
+      "reference_date": "2026-12-01",
+      "reference_date_label": "1 dic 2026"
     },
     {
       "type": "spending_anomaly",
       "priority": "high",
-      "title": "Alert spending — 30/11/2026",
-      "details": "2 zero + 13 high",
-      "reference_date": "2026-11-30",
-      "reference_date_label": "30 nov 2026",
+      "title": "Alert spending — 01/12/2026",
+      "details": "2 zero + 15 high",
+      "reference_date": "2026-12-01",
+      "reference_date_label": "1 dic 2026",
       "slack_target": "C0B2RE5KSHG",
-      "slack_template": ":rotating_light: *Check spending — 30/11/2026*\n*Top alert:*\n• :zap: L&A Booty Srl (Meta) — 0,00 € (storico 41,42 €) · _Causa da verificare_\n• :zap: ADV Helios - Rodi (Meta) — 0,00 € (storico 34,37 €) · _Causa da verificare_\n• :fire: Hotel Stendhal // ADS (Meta) — 105,85 € (-4,9%)\n_+ 12 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-11-30|:link: Apri dashboard →>",
+      "slack_template": ":rotating_light: *Check spending — 01/12/2026*\n*Top alert:*\n• :zap: L&A Booty Srl (Meta) — 0,00 € (storico 32,53 €) · _Causa da verificare_\n• :zap: Mario Festa (Meta) — 0,00 € (storico 8,65 €) · _Causa da verificare_\n• :fire: Ciccio + Sorriso ADV (Meta) — 128,47 € (+31,6%)\n_+ 14 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-12-01|:link: Apri dashboard →>",
       "skip_if_quiet": false
-    },
-    {
-      "type": "bf_fermo",
-      "priority": "high",
-      "title": "⚫ Bee Family HELIOS — nuovo fermo",
-      "source": "Meta",
-      "client_name": "HELIOS",
-      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1515205043021222",
-      "details": "spend_y=0, prev7=240,59 €",
-      "reference_date": "2026-11-30",
-      "reference_date_label": "30 nov 2026",
-      "slack_target": "U0B0P0N7A2U",
-      "slack_template": "⚫ *Bee Family — HELIOS (Meta)*: nuovo fermo\nSpending ieri: 0,00 € · Media 7gg precedente: 240,59 €\n<https://business.facebook.com/adsmanager/manage/campaigns?act=1515205043021222|Apri account →>",
-      "skip_if_quiet": false,
-      "severity": "high"
     }
   ]
 }
