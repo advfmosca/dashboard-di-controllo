@@ -1,18 +1,7 @@
 {
-  "generated_at": "2026-12-02T04:15:27.419063",
-  "reference_date": "2026-12-01",
+  "generated_at": "2026-12-03T04:15:38.271088",
+  "reference_date": "2026-12-02",
   "actions": [
-    {
-      "type": "high_spending",
-      "priority": "high",
-      "title": "🔴 Ciccio + Sorriso ADV · spesa anomala alta",
-      "platform": "Meta",
-      "account_id": "421004342260012",
-      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=421004342260012",
-      "details": "Spesa 128,47 € ieri vs media 7gg 97,65 € (+31,6%)",
-      "reference_date": "2026-12-01",
-      "reference_date_label": "1 dic 2026"
-    },
     {
       "type": "high_spending",
       "priority": "high",
@@ -20,30 +9,52 @@
       "platform": "Meta",
       "account_id": "687349689221880",
       "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=687349689221880",
-      "details": "Spesa 53,16 € ieri vs media 7gg 30,92 € (+72,0%)",
-      "reference_date": "2026-12-01",
-      "reference_date_label": "1 dic 2026"
+      "details": "Spesa 53,16 € ieri vs media 7gg 33,10 € (+60,6%)",
+      "reference_date": "2026-12-02",
+      "reference_date_label": "2 dic 2026"
+    },
+    {
+      "type": "high_spending",
+      "priority": "high",
+      "title": "🔴 ADV Helios - Rodi · spesa anomala alta",
+      "platform": "Meta",
+      "account_id": "1515205043021222",
+      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1515205043021222",
+      "details": "Spesa 50,43 € ieri vs media 7gg 28,89 € (+74,6%)",
+      "reference_date": "2026-12-02",
+      "reference_date_label": "2 dic 2026"
     },
     {
       "type": "new_fermo",
       "priority": "high",
-      "title": "⚫ Mario Festa · nuovo account fermo",
+      "title": "⚫ Villa Ermellina Siena · nuovo account fermo",
+      "platform": "TikTok",
+      "account_id": "7612666695502118929",
+      "ad_url": "https://ads.tiktok.com/i18n/dashboard?aadvid=7612666695502118929",
+      "details": "Spending 0 ieri, media 7gg precedente 17,87 €. Da verificare.",
+      "reference_date": "2026-12-02",
+      "reference_date_label": "2 dic 2026"
+    },
+    {
+      "type": "new_fermo",
+      "priority": "high",
+      "title": "⚫ Fondazione Saccone · nuovo account fermo",
       "platform": "Meta",
-      "account_id": "846711379200435",
-      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=846711379200435",
-      "details": "Spending 0 ieri, media 7gg precedente 8,65 €. Da verificare.",
-      "reference_date": "2026-12-01",
-      "reference_date_label": "1 dic 2026"
+      "account_id": "2858557891036552",
+      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=2858557891036552",
+      "details": "Spending 0 ieri, media 7gg precedente 6,84 €. Da verificare.",
+      "reference_date": "2026-12-02",
+      "reference_date_label": "2 dic 2026"
     },
     {
       "type": "spending_anomaly",
       "priority": "high",
-      "title": "Alert spending — 01/12/2026",
-      "details": "2 zero + 15 high",
-      "reference_date": "2026-12-01",
-      "reference_date_label": "1 dic 2026",
+      "title": "Alert spending — 02/12/2026",
+      "details": "4 zero + 12 high",
+      "reference_date": "2026-12-02",
+      "reference_date_label": "2 dic 2026",
       "slack_target": "C0B2RE5KSHG",
-      "slack_template": ":rotating_light: *Check spending — 01/12/2026*\n*Top alert:*\n• :zap: L&A Booty Srl (Meta) — 0,00 € (storico 32,53 €) · _Causa da verificare_\n• :zap: Mario Festa (Meta) — 0,00 € (storico 8,65 €) · _Causa da verificare_\n• :fire: Ciccio + Sorriso ADV (Meta) — 128,47 € (+31,6%)\n_+ 14 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-12-01|:link: Apri dashboard →>",
+      "slack_template": ":rotating_light: *Check spending — 02/12/2026*\n*Top alert:*\n• :zap: L&A Booty Srl (Meta) — 0,00 € (storico 24,05 €) · _Causa da verificare_\n• :zap: Villa Ermellina Siena (TikTok) — 0,00 € (storico 17,87 €) · _Causa da verificare_\n• :zap: Mario Festa (Meta) — 0,00 € (storico 7,13 €) · _Causa da verificare_\n_+ 13 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-12-02|:link: Apri dashboard →>",
       "skip_if_quiet": false
     }
   ]
