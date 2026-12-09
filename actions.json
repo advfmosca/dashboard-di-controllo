@@ -1,28 +1,47 @@
 {
-  "generated_at": "2026-12-07T04:16:28.131929",
-  "reference_date": "2026-12-06",
+  "generated_at": "2026-12-09T04:15:19.979989",
+  "reference_date": "2026-12-08",
   "actions": [
-    {
-      "type": "high_spending",
-      "priority": "high",
-      "title": "🔴 Hotel Lunetta · spesa anomala alta",
-      "platform": "Meta",
-      "account_id": "687349689221880",
-      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=687349689221880",
-      "details": "Spesa 62,28 € ieri vs media 7gg 44,21 € (+40,9%)",
-      "reference_date": "2026-12-06",
-      "reference_date_label": "6 dic 2026"
-    },
     {
       "type": "spending_anomaly",
       "priority": "high",
-      "title": "Alert spending — 06/12/2026",
-      "details": "3 zero + 19 high",
-      "reference_date": "2026-12-06",
-      "reference_date_label": "6 dic 2026",
+      "title": "Alert spending — 08/12/2026",
+      "details": "4 zero + 11 high",
+      "reference_date": "2026-12-08",
+      "reference_date_label": "8 dic 2026",
       "slack_target": "C0B2RE5KSHG",
-      "slack_template": ":rotating_light: *Check spending — 06/12/2026*\n*Top alert:*\n• :zap: Villa Ermellina Siena (TikTok) — 0,00 € (storico 6,46 €) · _Causa da verificare_\n• :zap: Fondazione Saccone (Meta) — 0,00 € (storico 2,78 €) · _Causa da verificare_\n• :zap: Mario Festa (Meta) — 0,00 € (storico 2,29 €) · _Causa da verificare_\n_+ 19 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-12-06|:link: Apri dashboard →>",
+      "slack_template": ":rotating_light: *Check spending — 08/12/2026*\n*Top alert:*\n• :zap: Hotel Stendhal // ADS (Meta) — 0,00 € (storico 92,92 €) · _Causa da verificare_\n• :zap: BeeFamily 2 (Meta) — 0,00 € (storico 72,90 €) · _Causa da verificare_\n• :zap: ADV Helios - Rodi (Meta) — 0,00 € (storico 50,41 €) · _Causa da verificare_\n_+ 12 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-12-08|:link: Apri dashboard →>",
       "skip_if_quiet": false
+    },
+    {
+      "type": "bf_fermo",
+      "priority": "high",
+      "title": "⚫ Bee Family HELIOS — nuovo fermo",
+      "source": "Meta",
+      "client_name": "HELIOS",
+      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1515205043021222",
+      "details": "spend_y=0, prev7=352,85 €",
+      "reference_date": "2026-12-08",
+      "reference_date_label": "8 dic 2026",
+      "slack_target": "U0B0P0N7A2U",
+      "slack_template": "⚫ *Bee Family — HELIOS (Meta)*: nuovo fermo\nSpending ieri: 0,00 € · Media 7gg precedente: 352,85 €\n<https://business.facebook.com/adsmanager/manage/campaigns?act=1515205043021222|Apri account →>",
+      "skip_if_quiet": false,
+      "severity": "high"
+    },
+    {
+      "type": "bf_fermo",
+      "priority": "high",
+      "title": "⚫ Bee Family BEEFAMILY 2 — nuovo fermo",
+      "source": "Meta",
+      "client_name": "BEEFAMILY 2",
+      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1506205527775161",
+      "details": "spend_y=0, prev7=510,27 €",
+      "reference_date": "2026-12-08",
+      "reference_date_label": "8 dic 2026",
+      "slack_target": "U0B0P0N7A2U",
+      "slack_template": "⚫ *Bee Family — BEEFAMILY 2 (Meta)*: nuovo fermo\nSpending ieri: 0,00 € · Media 7gg precedente: 510,27 €\n<https://business.facebook.com/adsmanager/manage/campaigns?act=1506205527775161|Apri account →>",
+      "skip_if_quiet": false,
+      "severity": "high"
     }
   ]
 }
