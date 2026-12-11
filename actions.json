@@ -1,16 +1,27 @@
 {
-  "generated_at": "2026-12-10T04:15:44.340881",
-  "reference_date": "2026-12-09",
+  "generated_at": "2026-12-11T04:14:47.663350",
+  "reference_date": "2026-12-10",
   "actions": [
+    {
+      "type": "high_spending",
+      "priority": "high",
+      "title": "🔴 Sardinia Family Villas · spesa anomala alta",
+      "platform": "Google",
+      "account_id": "705-314-5188",
+      "ad_url": "https://ads.google.com/aw/campaigns?__c=7053145188",
+      "details": "Spesa 91,21 € ieri vs media 7gg 69,37 € (+31,5%)",
+      "reference_date": "2026-12-10",
+      "reference_date_label": "10 dic 2026"
+    },
     {
       "type": "spending_anomaly",
       "priority": "high",
-      "title": "Alert spending — 09/12/2026",
-      "details": "2 zero + 3 high",
-      "reference_date": "2026-12-09",
-      "reference_date_label": "9 dic 2026",
+      "title": "Alert spending — 10/12/2026",
+      "details": "2 zero + 6 high",
+      "reference_date": "2026-12-10",
+      "reference_date_label": "10 dic 2026",
       "slack_target": "C0B2RE5KSHG",
-      "slack_template": ":rotating_light: *Check spending — 09/12/2026*\n*Top alert:*\n• :zap: Hotel Stendhal // ADS (Meta) — 0,00 € (storico 76,14 €) · _Causa da verificare_\n• :zap: BeeFamily 2 (Meta) — 0,00 € (storico 60,81 €) · _Causa da verificare_\n• :fire: Ciccio + Sorriso ADV (Meta) — 105,72 € (+5,5%)\n_+ 2 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-12-09|:link: Apri dashboard →>",
+      "slack_template": ":rotating_light: *Check spending — 10/12/2026*\n*Top alert:*\n• :zap: Hotel Stendhal // ADS (Meta) — 0,00 € (storico 60,31 €) · _Causa da verificare_\n• :zap: BeeFamily 2 (Meta) — 0,00 € (storico 50,89 €) · _Causa da verificare_\n• :fire: Ciccio + Sorriso ADV (Meta) — 118,33 € (+15,7%)\n_+ 5 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-12-10|:link: Apri dashboard →>",
       "skip_if_quiet": false
     },
     {
@@ -20,11 +31,11 @@
       "source": "Meta",
       "client_name": "BEEFAMILY 2",
       "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1506205527775161",
-      "details": "spend_y=0, prev7=425,70 €",
-      "reference_date": "2026-12-09",
-      "reference_date_label": "9 dic 2026",
+      "details": "spend_y=0, prev7=356,25 €",
+      "reference_date": "2026-12-10",
+      "reference_date_label": "10 dic 2026",
       "slack_target": "U0B0P0N7A2U",
-      "slack_template": "⚠️ *Bee Family — BEEFAMILY 2 (Meta)*: fermo persistente\nSpending ieri: 0,00 € · Media 7gg precedente: 425,70 €\n<https://business.facebook.com/adsmanager/manage/campaigns?act=1506205527775161|Apri account →>",
+      "slack_template": "⚠️ *Bee Family — BEEFAMILY 2 (Meta)*: fermo persistente\nSpending ieri: 0,00 € · Media 7gg precedente: 356,25 €\n<https://business.facebook.com/adsmanager/manage/campaigns?act=1506205527775161|Apri account →>",
       "skip_if_quiet": true,
       "severity": "medium"
     }
