@@ -1,27 +1,49 @@
 {
-  "generated_at": "2026-12-16T04:15:22.720320",
-  "reference_date": "2026-12-15",
+  "generated_at": "2026-12-17T04:15:54.699261",
+  "reference_date": "2026-12-16",
   "actions": [
     {
       "type": "high_spending",
       "priority": "high",
-      "title": "🔴 Villa Ermellina Siena · spesa anomala alta",
+      "title": "🔴 Hotel Albatros NEW · spesa anomala alta",
+      "platform": "Google",
+      "account_id": "517-405-1660",
+      "ad_url": "https://ads.google.com/aw/campaigns?__c=5174051660",
+      "details": "Spesa 148,26 € ieri vs media 7gg 32,73 € (+353,0%)",
+      "reference_date": "2026-12-16",
+      "reference_date_label": "16 dic 2026"
+    },
+    {
+      "type": "high_spending",
+      "priority": "high",
+      "title": "🔴 Sardinia Family Villas · spesa anomala alta",
+      "platform": "Google",
+      "account_id": "705-314-5188",
+      "ad_url": "https://ads.google.com/aw/campaigns?__c=7053145188",
+      "details": "Spesa 87,56 € ieri vs media 7gg 67,30 € (+30,1%)",
+      "reference_date": "2026-12-16",
+      "reference_date_label": "16 dic 2026"
+    },
+    {
+      "type": "new_fermo",
+      "priority": "high",
+      "title": "⚫ NEW ADS // NILO · nuovo account fermo",
       "platform": "Meta",
-      "account_id": "30233607946222961",
-      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=30233607946222961",
-      "details": "Spesa 69,96 € ieri vs media 7gg 46,88 € (+49,2%)",
-      "reference_date": "2026-12-15",
-      "reference_date_label": "15 dic 2026"
+      "account_id": "1588725295419832",
+      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1588725295419832",
+      "details": "Spending 0 ieri, media 7gg precedente 6,39 €. Da verificare.",
+      "reference_date": "2026-12-16",
+      "reference_date_label": "16 dic 2026"
     },
     {
       "type": "spending_anomaly",
       "priority": "high",
-      "title": "Alert spending — 15/12/2026",
-      "details": "1 zero + 4 high",
-      "reference_date": "2026-12-15",
-      "reference_date_label": "15 dic 2026",
+      "title": "Alert spending — 16/12/2026",
+      "details": "2 zero + 6 high",
+      "reference_date": "2026-12-16",
+      "reference_date_label": "16 dic 2026",
       "slack_target": "C0B2RE5KSHG",
-      "slack_template": ":rotating_light: *Check spending — 15/12/2026*\n*Top alert:*\n• :zap: Villa Ermellina Siena (TikTok) — 0,00 € (storico 11,60 €) · _Causa da verificare_\n• :fire: Ciccio + Sorriso ADV (Meta) — 135,71 € (+14,5%)\n• :fire: Villa Ermellina Siena (Meta) — 69,96 € (+49,2%)\n_+ 2 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-12-15|:link: Apri dashboard →>",
+      "slack_template": ":rotating_light: *Check spending — 16/12/2026*\n*Top alert:*\n• :zap: Villa Ermellina Siena (TikTok) — 0,00 € (storico 8,18 €) · _Causa da verificare_\n• :zap: NEW ADS // NILO (Meta) — 0,00 € (storico 6,39 €) · _Causa da verificare_\n• :fire: Hotel Albatros NEW (Google) — 148,26 € (+353,0%)\n_+ 5 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-12-16|:link: Apri dashboard →>",
       "skip_if_quiet": false
     }
   ]
