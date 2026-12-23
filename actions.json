@@ -1,16 +1,27 @@
 {
-  "generated_at": "2026-12-22T04:15:56.421731",
-  "reference_date": "2026-12-21",
+  "generated_at": "2026-12-23T04:15:46.507834",
+  "reference_date": "2026-12-22",
   "actions": [
+    {
+      "type": "high_spending",
+      "priority": "high",
+      "title": "🔴 Sardinia Family Villas · spesa anomala alta",
+      "platform": "Google",
+      "account_id": "705-314-5188",
+      "ad_url": "https://ads.google.com/aw/campaigns?__c=7053145188",
+      "details": "Spesa 99,81 € ieri vs media 7gg 65,50 € (+52,4%)",
+      "reference_date": "2026-12-22",
+      "reference_date_label": "22 dic 2026"
+    },
     {
       "type": "spending_anomaly",
       "priority": "high",
-      "title": "Alert spending — 21/12/2026",
-      "details": "2 zero + 4 high",
-      "reference_date": "2026-12-21",
-      "reference_date_label": "21 dic 2026",
+      "title": "Alert spending — 22/12/2026",
+      "details": "2 zero + 7 high",
+      "reference_date": "2026-12-22",
+      "reference_date_label": "22 dic 2026",
       "slack_target": "C0B2RE5KSHG",
-      "slack_template": ":rotating_light: *Check spending — 21/12/2026*\n*Top alert:*\n• :zap: CW CM 2020 - AP (Meta) — 0,00 € (storico 31,08 €) · _Causa da verificare_\n• :zap: NEW ADS // NILO (Meta) — 0,00 € (storico 0,92 €) · _Causa da verificare_\n• :fire: Ciccio + Sorriso ADV (Meta) — 110,66 € (-8,6%)\n_+ 3 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-12-21|:link: Apri dashboard →>",
+      "slack_template": ":rotating_light: *Check spending — 22/12/2026*\n*Top alert:*\n• :zap: CW CM 2020 - AP (Meta) — 0,00 € (storico 24,32 €) · _Causa da verificare_\n• :zap: NEW ADS // NILO (Meta) — 0,00 € (storico 0,31 €) · _Causa da verificare_\n• :fire: Ciccio + Sorriso ADV (Meta) — 120,08 € (-4,3%)\n_+ 6 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-12-22|:link: Apri dashboard →>",
       "skip_if_quiet": false
     }
   ]
