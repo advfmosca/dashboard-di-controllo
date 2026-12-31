@@ -1,0 +1,4392 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-31T04:15:34.409492",
+  "generated_at_label": "31/12/2026 04:15",
+  "reference_date": "2026-12-30",
+  "reference_date_label": "30 dic 2026",
+  "pages_url": "https://advfmosca.github.io/dashboard-di-controllo/",
+  "errors": [],
+  "overview": {
+    "total_spend": 1770.03,
+    "active_accounts": 45,
+    "total_accounts": 47,
+    "date_label": "30/12/2026",
+    "platforms": [
+      {
+        "name": "Meta",
+        "accounts": 31,
+        "spend": 1313.79,
+        "pct": 74.22
+      },
+      {
+        "name": "Google",
+        "accounts": 11,
+        "spend": 346.19,
+        "pct": 19.56
+      },
+      {
+        "name": "TikTok",
+        "accounts": 5,
+        "spend": 110.05,
+        "pct": 6.22
+      }
+    ],
+    "projects": [
+      {
+        "name": "BeeFamily",
+        "spend": 1147.26,
+        "accounts": 22,
+        "pct": 72.18
+      },
+      {
+        "name": "AGHC",
+        "spend": 442.16,
+        "accounts": 17,
+        "pct": 27.82
+      }
+    ]
+  },
+  "spending": {
+    "target_day": "2026-12-30",
+    "totals": {
+      "meta": 30,
+      "google": 11,
+      "tiktok": 5,
+      "total": 46
+    },
+    "zero": [],
+    "high": [
+      {
+        "platform": "Meta",
+        "account_id": "421004342260012",
+        "account_name": "Ciccio + Sorriso ADV",
+        "target": 114.59,
+        "mean7": 127.28,
+        "delta": -9.97,
+        "triggers": [
+          ">50€"
+        ],
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=421004342260012"
+      },
+      {
+        "platform": "Google",
+        "account_id": "705-314-5188",
+        "account_name": "Sardinia Family Villas",
+        "target": 71.49,
+        "mean7": 66.08,
+        "delta": 8.19,
+        "triggers": [
+          ">50€"
+        ],
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=7053145188"
+      },
+      {
+        "platform": "Google",
+        "account_id": "718-909-9456",
+        "account_name": "Hotel Rivamare Jesolo",
+        "target": 71.41,
+        "mean7": 50.97,
+        "delta": 40.11,
+        "triggers": [
+          ">50€",
+          ">30%"
+        ],
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=7189099456"
+      },
+      {
+        "platform": "Google",
+        "account_id": "517-405-1660",
+        "account_name": "Hotel Albatros NEW",
+        "target": 67.9,
+        "mean7": 99.74,
+        "delta": -31.93,
+        "triggers": [
+          ">50€"
+        ],
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=5174051660"
+      },
+      {
+        "platform": "Meta",
+        "account_id": "1201395876543423",
+        "account_name": "Altafiumara | Account Pubblicitario",
+        "target": 12.09,
+        "mean7": 9.23,
+        "delta": 30.97,
+        "triggers": [
+          ">30%"
+        ],
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1201395876543423"
+      }
+    ]
+  },
+  "beefamily": {
+    "kpi": {
+      "actives": 22,
+      "total": 38,
+      "total_spend": 1147.27,
+      "total_contatti": 428,
+      "cpc_y": 2.68,
+      "cpc_mean": 3.83
+    },
+    "entries": [
+      {
+        "name": "RIVAMARE",
+        "source": "Google",
+        "spend_y": 71.41,
+        "contatti_y": 0,
+        "prev7_spend": 356.76,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=7189099456",
+        "status": {
+          "color": "yellow",
+          "label": "Spesa in salita",
+          "reason": "Spesi 71,41 € vs media 7gg 50,97 € (+40,1%)"
+        }
+      },
+      {
+        "name": "TRIESTE",
+        "source": "Google",
+        "spend_y": 4.41,
+        "contatti_y": 0,
+        "prev7_spend": 82.42,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=3978002496",
+        "status": {
+          "color": "yellow",
+          "label": "Spesa in calo",
+          "reason": "Spesi 4,41 € vs media 7gg 11,77 € (-62,5%)"
+        }
+      },
+      {
+        "name": "ARIANNA",
+        "source": "Meta",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=908982640845603",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "ARIANNA",
+        "source": "Google",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=7528945060",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "BONADIES",
+        "source": "Google",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=6149388109",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "CIRILLO",
+        "source": "Meta",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=432856047384850",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "CRISTALLO",
+        "source": "Meta",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=733342015364558",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "CRISTALLO",
+        "source": "Google",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=7986566211",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "DELTA BLU",
+        "source": "Meta",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=236880885374018",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "DELTA BLU",
+        "source": "Google",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=6385524256",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "HOY VILLAGE",
+        "source": "Meta",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1234016965549263",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "HOY VILLAGE",
+        "source": "Google",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=6900641891",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "MALASPINA",
+        "source": "Meta",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=900620849401028",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "MALASPINA",
+        "source": "Google",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=4860607017",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "RIVAMARE",
+        "source": "Meta",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1240912661421243",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "SARDINIA",
+        "source": "Meta",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=608324351982441",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "TETI",
+        "source": "Meta",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=408911445156468",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "TETI",
+        "source": "Google",
+        "spend_y": 0,
+        "contatti_y": 0,
+        "prev7_spend": 0.0,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=2772076095",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        }
+      },
+      {
+        "name": "COLOR HOLIDAY",
+        "source": "Meta",
+        "spend_y": 424.87,
+        "contatti_y": 159,
+        "prev7_spend": 3279.23,
+        "prev7_contatti": 834,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1576344015714351",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 424,87 € (media 7gg 468,46 €, -9,3%) · 159 contatti (CPL 2,67 €)"
+        }
+      },
+      {
+        "name": "CICCIO",
+        "source": "Meta",
+        "spend_y": 114.59,
+        "contatti_y": 55,
+        "prev7_spend": 890.97,
+        "prev7_contatti": 263,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=421004342260012",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 114,59 € (media 7gg 127,28 €, -10,0%) · 55 contatti (CPL 2,08 €)"
+        }
+      },
+      {
+        "name": "SARDINIA",
+        "source": "Google",
+        "spend_y": 71.49,
+        "contatti_y": 0,
+        "prev7_spend": 462.58,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=7053145188",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 71,49 € (media 7gg 66,08 €, +8,2%)"
+        }
+      },
+      {
+        "name": "ALBATROS",
+        "source": "Google",
+        "spend_y": 67.9,
+        "contatti_y": 0,
+        "prev7_spend": 698.19,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=5174051660",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 67,90 € (media 7gg 99,74 €, -31,9%)"
+        }
+      },
+      {
+        "name": "BRORA",
+        "source": "Meta",
+        "spend_y": 46.87,
+        "contatti_y": 35,
+        "prev7_spend": 363.41,
+        "prev7_contatti": 206,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=508414914703199",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 46,87 € (media 7gg 51,92 €, -9,7%) · 35 contatti (CPL 1,34 €)"
+        }
+      },
+      {
+        "name": "BEEFAMILY 2",
+        "source": "Meta",
+        "spend_y": 41.12,
+        "contatti_y": 9,
+        "prev7_spend": 286.33,
+        "prev7_contatti": 44,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1506205527775161",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 41,12 € (media 7gg 40,90 €, +0,5%) · 9 contatti (CPL 4,57 €)"
+        }
+      },
+      {
+        "name": "HELIOS",
+        "source": "Meta",
+        "spend_y": 37.02,
+        "contatti_y": 20,
+        "prev7_spend": 289.23,
+        "prev7_contatti": 122,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1515205043021222",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 37,02 € (media 7gg 41,32 €, -10,4%) · 20 contatti (CPL 1,85 €)"
+        }
+      },
+      {
+        "name": "ALBATROS",
+        "source": "Meta",
+        "spend_y": 27.74,
+        "contatti_y": 29,
+        "prev7_spend": 220.87,
+        "prev7_contatti": 153,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=630436088886762",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 27,74 € (media 7gg 31,55 €, -12,1%) · 29 contatti (CPL 0,96 €)"
+        }
+      },
+      {
+        "name": "OLIMPIC",
+        "source": "Google",
+        "spend_y": 26.82,
+        "contatti_y": 0,
+        "prev7_spend": 168.95,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=8819917013",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 26,82 € (media 7gg 24,14 €, +11,1%)"
+        }
+      },
+      {
+        "name": "H&V",
+        "source": "Google",
+        "spend_y": 26.33,
+        "contatti_y": 0,
+        "prev7_spend": 199.33,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=8162271235",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 26,33 € (media 7gg 28,48 €, -7,5%)"
+        }
+      },
+      {
+        "name": "EL CID",
+        "source": "Google",
+        "spend_y": 25.45,
+        "contatti_y": 0,
+        "prev7_spend": 331.18,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=3433839480",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 25,45 € (media 7gg 47,31 €, -46,2%)"
+        }
+      },
+      {
+        "name": "OLIMPIC",
+        "source": "Meta",
+        "spend_y": 25.24,
+        "contatti_y": 13,
+        "prev7_spend": 172.4,
+        "prev7_contatti": 57,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=2855621041150238",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 25,24 € (media 7gg 24,63 €, +2,5%) · 13 contatti (CPL 1,94 €)"
+        }
+      },
+      {
+        "name": "H&V",
+        "source": "Meta",
+        "spend_y": 24.18,
+        "contatti_y": 22,
+        "prev7_spend": 216.74,
+        "prev7_contatti": 151,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=343882111507930",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 24,18 € (media 7gg 30,96 €, -21,9%) · 22 contatti (CPL 1,10 €)"
+        }
+      },
+      {
+        "name": "EL CID",
+        "source": "Meta",
+        "spend_y": 23.69,
+        "contatti_y": 16,
+        "prev7_spend": 178.06,
+        "prev7_contatti": 96,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=978507964180533",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 23,69 € (media 7gg 25,44 €, -6,9%) · 16 contatti (CPL 1,48 €)"
+        }
+      },
+      {
+        "name": "SOGNO",
+        "source": "Meta",
+        "spend_y": 21.83,
+        "contatti_y": 18,
+        "prev7_spend": 160.19,
+        "prev7_contatti": 93,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=737254889441352",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 21,83 € (media 7gg 22,88 €, -4,6%) · 18 contatti (CPL 1,21 €)"
+        }
+      },
+      {
+        "name": "TRIESTE",
+        "source": "Meta",
+        "spend_y": 19.08,
+        "contatti_y": 19,
+        "prev7_spend": 140.12,
+        "prev7_contatti": 99,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=692054874845160",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 19,08 € (media 7gg 20,02 €, -4,7%) · 19 contatti (CPL 1,00 €)"
+        }
+      },
+      {
+        "name": "MAURITIUS",
+        "source": "Meta",
+        "spend_y": 18.25,
+        "contatti_y": 33,
+        "prev7_spend": 146.36,
+        "prev7_contatti": 207,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=574208703469432",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 18,25 € (media 7gg 20,91 €, -12,7%) · 33 contatti (CPL 0,55 €)"
+        }
+      },
+      {
+        "name": "MAURITIUS",
+        "source": "Google",
+        "spend_y": 11.91,
+        "contatti_y": 0,
+        "prev7_spend": 134.02,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=6782867092",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 11,91 € (media 7gg 19,15 €, -37,8%)"
+        }
+      },
+      {
+        "name": "HELIOS",
+        "source": "Google",
+        "spend_y": 10.48,
+        "contatti_y": 0,
+        "prev7_spend": 65.49,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=1113563903",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 10,48 € (media 7gg 9,36 €, +12,0%)"
+        }
+      },
+      {
+        "name": "SOGNO",
+        "source": "Google",
+        "spend_y": 6.59,
+        "contatti_y": 0,
+        "prev7_spend": 70.82,
+        "prev7_contatti": 0,
+        "ad_url": "https://ads.google.com/aw/campaigns?__c=3441889884",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 6,59 € (media 7gg 10,12 €, -34,9%)"
+        }
+      }
+    ],
+    "cards": [
+      {
+        "id": "trieste",
+        "name": "TRIESTE",
+        "spend_window": 468.42,
+        "spend_y": 23.49,
+        "contatti_window": 235,
+        "contatti_y": 19,
+        "cpl_window": 1.99,
+        "window_days": 15,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "trend_pct": -3.2,
+        "status": {
+          "color": "yellow",
+          "label": "Spesa in calo",
+          "reason": "Spesi 4,41 € vs media 7gg 11,77 € (-62,5%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni TRIESTE mantiene una traiettoria di crociera (-3% tra prima e seconda metà del periodo): 468,42 € di investimento distribuiti su 15 giorni effettivi, a un ritmo medio di 31,23 € al giorno, con la giornata di massima erogazione di domenica a 39,69 €.</p><p>Sul fronte conversioni il periodo restituisce <strong>235 contatti generati</strong> a un CPL medio di <strong>1,99 €</strong> — un costo per lead molto efficiente considerato l'investimento medio di 31,23 € al giorno. Il mix di acquisizione si divide tra <strong>Meta</strong> con 235 contatti a CPL 1,27 € e <strong>Google</strong> con 168,86 € di spesa senza contatti attribuiti. Tra le conversioni di ieri sono entrati 19 contatti, in linea con la media del periodo.</p><p>In uno scenario competitivo che continua a comprimere i margini di efficienza, mantenere questa cadenza significa difendere il CPL attuale senza forzare il sistema: la base dati che stiamo costruendo nel periodo è coerente con il piano di acquisizione concordato ed è la fondazione su cui si misurerà la stagione.</p>",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=692054874845160",
+        "ad_url_google": "https://ads.google.com/aw/campaigns?__c=3978002496",
+        "meta_campaigns": [
+          {
+            "name": "Summer 2027",
+            "spend": 323.99,
+            "lead": 250,
+            "cpl": 1.3,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "google_campaigns": [
+          {
+            "name": "[MF] - Performance Max",
+            "spend": 150.55,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          },
+          {
+            "name": "[MF] - Brand",
+            "spend": 31.82,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          }
+        ]
+      },
+      {
+        "id": "rivamare",
+        "name": "RIVAMARE",
+        "spend_window": 428.17,
+        "spend_y": 71.41,
+        "contatti_window": 0,
+        "contatti_y": 0,
+        "cpl_window": null,
+        "window_days": 15,
+        "trend_arrow": "—",
+        "trend_label": "n/d",
+        "trend_pct": null,
+        "status": {
+          "color": "yellow",
+          "label": "Spesa in salita",
+          "reason": "Spesi 71,41 € vs media 7gg 50,97 € (+40,1%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni RIVAMARE mantiene una traiettoria di crociera: 428,17 € di investimento distribuiti su 8 giorni effettivi, a un ritmo medio di 28,54 € al giorno, con la giornata di massima erogazione di giovedì a 77,91 €.</p><p>Sul fronte conversioni il periodo chiude a zero contatti diretti a fronte di 428,17 € di investimento, con una media di 28,54 € al giorno.</p><p>Il segnale di zero contatti a fronte di spesa attiva richiede un'analisi tecnica: si tratta verosimilmente di una rottura nel flusso di tracciamento o di un disallineamento tra creatività e funnel, da verificare prima che la prossima settimana confermi il pattern.</p>",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=1240912661421243",
+        "ad_url_google": "https://ads.google.com/aw/campaigns?__c=7189099456",
+        "meta_campaigns": [],
+        "google_campaigns": [
+          {
+            "name": "[dach]. - Search Hotel",
+            "spend": 115.31,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          },
+          {
+            "name": "[dach]. - Search Family",
+            "spend": 112.61,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          },
+          {
+            "name": "[dach] - Leads-Performance Max",
+            "spend": 89.2,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          },
+          {
+            "name": "[dach]. - Search Brand",
+            "spend": 80.3,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          },
+          {
+            "name": "Performance Max - Home",
+            "spend": 30.74,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          }
+        ]
+      },
+      {
+        "id": "sardinia",
+        "name": "SARDINIA",
+        "spend_window": 1043.32,
+        "spend_y": 71.49,
+        "contatti_window": 0,
+        "contatti_y": 0,
+        "cpl_window": null,
+        "window_days": 15,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "trend_pct": -8.2,
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        },
+        "rational": "<p>Negli ultimi 15 giorni SARDINIA mantiene una traiettoria di crociera (-8% tra prima e seconda metà del periodo): 1.043,32 € di investimento distribuiti su 15 giorni effettivi, a un ritmo medio di 69,55 € al giorno, con la giornata di massima erogazione di martedì a 99,81 €.</p><p>Sul fronte conversioni il periodo chiude a zero contatti diretti a fronte di 1.043,32 € di investimento, con una media di 69,55 € al giorno.</p><p>Il segnale di zero contatti a fronte di spesa attiva richiede un'analisi tecnica: si tratta verosimilmente di una rottura nel flusso di tracciamento o di un disallineamento tra creatività e funnel, da verificare prima che la prossima settimana confermi il pattern.</p>",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=608324351982441",
+        "ad_url_google": "https://ads.google.com/aw/campaigns?__c=7053145188",
+        "meta_campaigns": [],
+        "google_campaigns": [
+          {
+            "name": "[DE] - Performance Max - Ville",
+            "spend": 931.67,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          },
+          {
+            "name": "[IT] - Performance Max",
+            "spend": 160.7,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          }
+        ]
+      },
+      {
+        "id": "color-holiday",
+        "name": "COLOR HOLIDAY",
+        "spend_window": 6506.82,
+        "spend_y": 424.87,
+        "contatti_window": 1565,
+        "contatti_y": 159,
+        "cpl_window": 4.16,
+        "window_days": 15,
+        "trend_arrow": "↑",
+        "trend_label": "in crescita",
+        "trend_pct": 15.6,
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 424,87 € (media 7gg 468,46 €, -9,3%) · 159 contatti (CPL 2,67 €)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni COLOR HOLIDAY mantiene una traiettoria di crociera (+16% tra prima e seconda metà del periodo): 6.506,82 € di investimento distribuiti su 15 giorni effettivi, a un ritmo medio di 433,79 € al giorno, con la giornata di massima erogazione di mercoledì a 572,24 €.</p><p>Sul fronte conversioni il periodo restituisce <strong>1.565 contatti generati</strong> a un CPL medio di <strong>4,16 €</strong> — un costo per lead molto efficiente considerato l'investimento medio di 433,79 € al giorno. L'intero volume di contatti è stato lavorato sul canale <strong>Meta</strong> a CPL 4,16 €. L'ultimo giorno ha registrato <strong>159 contatti</strong>, segnale che il messaggio attuale intercetta in modo efficace la domanda.</p><p>In uno scenario competitivo che continua a comprimere i margini di efficienza, mantenere questa cadenza significa difendere il CPL attuale senza forzare il sistema: la base dati che stiamo costruendo nel periodo è coerente con il piano di acquisizione concordato ed è la fondazione su cui si misurerà la stagione.</p>",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=1576344015714351",
+        "ad_url_google": null,
+        "meta_campaigns": [
+          {
+            "name": "Palace - Estate 2027",
+            "spend": 834.69,
+            "lead": 182,
+            "cpl": 4.59,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "Green Village - Estate 2027",
+            "spend": 833.97,
+            "lead": 221,
+            "cpl": 3.77,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "Bay - Estate 2027",
+            "spend": 823.48,
+            "lead": 245,
+            "cpl": 3.36,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "Perla Village - Estate 2027",
+            "spend": 816.36,
+            "lead": 260,
+            "cpl": 3.14,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "Metropolitan - Estate 2027",
+            "spend": 647.88,
+            "lead": 133,
+            "cpl": 4.87,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "Ermitage - Estate 2027",
+            "spend": 640.2,
+            "lead": 93,
+            "cpl": 6.88,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "King Marte - Estate 2027",
+            "spend": 639.87,
+            "lead": 96,
+            "cpl": 6.67,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "Miami - Estate 2027",
+            "spend": 415.85,
+            "lead": 97,
+            "cpl": 4.29,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "Alexandra Plaza - Estate 2027",
+            "spend": 413.46,
+            "lead": 175,
+            "cpl": 2.36,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "Mokambo - Estate 2027",
+            "spend": 412.34,
+            "lead": 81,
+            "cpl": 5.09,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "Dolmen - Estate 2027",
+            "spend": 402.37,
+            "lead": 44,
+            "cpl": 9.14,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "Color - Ricerca personale",
+            "spend": 326.08,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "google_campaigns": []
+      },
+      {
+        "id": "albatros",
+        "name": "ALBATROS",
+        "spend_window": 1923.74,
+        "spend_y": 95.64,
+        "contatti_window": 294,
+        "contatti_y": 29,
+        "cpl_window": 6.54,
+        "window_days": 15,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "trend_pct": -2.3,
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 67,90 € (media 7gg 99,74 €, -31,9%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni ALBATROS mantiene una traiettoria di crociera (-2% tra prima e seconda metà del periodo): 1.923,74 € di investimento distribuiti su 15 giorni effettivi, a un ritmo medio di 128,25 € al giorno, con la giornata di massima erogazione di mercoledì a 164,41 €.</p><p>Sul fronte conversioni il periodo restituisce <strong>294 contatti generati</strong> a un CPL medio di <strong>6,54 €</strong> — un costo per lead in linea con il benchmark di settore considerato l'investimento medio di 128,25 € al giorno. Il mix di acquisizione si divide tra <strong>Meta</strong> con 294 contatti a CPL 1,54 € e <strong>Google</strong> con 1.470,27 € di spesa senza contatti attribuiti. Tra le conversioni di ieri sono entrati 29 contatti, in linea con la media del periodo.</p><p>In uno scenario competitivo che continua a comprimere i margini di efficienza, mantenere questa cadenza significa difendere il CPL attuale senza forzare il sistema: la base dati che stiamo costruendo nel periodo è coerente con il piano di acquisizione concordato ed è la fondazione su cui si misurerà la stagione.</p>",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=630436088886762",
+        "ad_url_google": "https://ads.google.com/aw/campaigns?__c=5174051660",
+        "meta_campaigns": [
+          {
+            "name": "Albatros · Estate 2027 · Lead",
+            "spend": 491.04,
+            "lead": 309,
+            "cpl": 1.59,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "google_campaigns": [
+          {
+            "name": "[MF] - Performance Max - DE",
+            "spend": 960.8,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          },
+          {
+            "name": "[MF] - Performance Max - Sigep",
+            "spend": 441.23,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          },
+          {
+            "name": "[MF] - Performance Max",
+            "spend": 100.67,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          }
+        ]
+      },
+      {
+        "id": "ciccio",
+        "name": "CICCIO",
+        "spend_window": 1868.5,
+        "spend_y": 114.59,
+        "contatti_window": 564,
+        "contatti_y": 55,
+        "cpl_window": 3.31,
+        "window_days": 15,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "trend_pct": 2.0,
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 114,59 € (media 7gg 127,28 €, -10,0%) · 55 contatti (CPL 2,08 €)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni CICCIO mantiene una traiettoria di crociera (+2% tra prima e seconda metà del periodo): 1.868,50 € di investimento distribuiti su 15 giorni effettivi, a un ritmo medio di 124,57 € al giorno, con la giornata di massima erogazione di domenica a 156,92 €.</p><p>Sul fronte conversioni il periodo restituisce <strong>564 contatti generati</strong> a un CPL medio di <strong>3,31 €</strong> — un costo per lead molto efficiente considerato l'investimento medio di 124,57 € al giorno. L'intero volume di contatti è stato lavorato sul canale <strong>Meta</strong> a CPL 3,31 €. L'ultimo giorno ha registrato <strong>55 contatti</strong>, segnale che il messaggio attuale intercetta in modo efficace la domanda.</p><p>In uno scenario competitivo che continua a comprimere i margini di efficienza, mantenere questa cadenza significa difendere il CPL attuale senza forzare il sistema: la base dati che stiamo costruendo nel periodo è coerente con il piano di acquisizione concordato ed è la fondazione su cui si misurerà la stagione.</p>",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=421004342260012",
+        "ad_url_google": null,
+        "meta_campaigns": [
+          {
+            "name": "SUMMER_2027",
+            "spend": 1595.71,
+            "lead": 501,
+            "cpl": 3.19,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "CHRISTMAS_DAYS_2027",
+            "spend": 410.0,
+            "lead": 104,
+            "cpl": 3.94,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "google_campaigns": []
+      },
+      {
+        "id": "el-cid",
+        "name": "EL CID",
+        "spend_window": 1083.59,
+        "spend_y": 49.14,
+        "contatti_window": 214,
+        "contatti_y": 16,
+        "cpl_window": 5.06,
+        "window_days": 15,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "trend_pct": -7.0,
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 25,45 € (media 7gg 47,31 €, -46,2%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni EL CID mantiene una traiettoria di crociera (-7% tra prima e seconda metà del periodo): 1.083,59 € di investimento distribuiti su 15 giorni effettivi, a un ritmo medio di 72,24 € al giorno, con la giornata di massima erogazione di venerdì a 80,57 €.</p><p>Sul fronte conversioni il periodo restituisce <strong>214 contatti generati</strong> a un CPL medio di <strong>5,06 €</strong> — un costo per lead in linea con il benchmark di settore considerato l'investimento medio di 72,24 € al giorno. Il mix di acquisizione si divide tra <strong>Meta</strong> con 214 contatti a CPL 1,79 € e <strong>Google</strong> con 701,40 € di spesa senza contatti attribuiti. Tra le conversioni di ieri sono entrati 16 contatti, in linea con la media del periodo.</p><p>In uno scenario competitivo che continua a comprimere i margini di efficienza, mantenere questa cadenza significa difendere il CPL attuale senza forzare il sistema: la base dati che stiamo costruendo nel periodo è coerente con il piano di acquisizione concordato ed è la fondazione su cui si misurerà la stagione.</p>",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=978507964180533",
+        "ad_url_google": "https://ads.google.com/aw/campaigns?__c=3433839480",
+        "meta_campaigns": [
+          {
+            "name": "El Cid · Estate 2027 · Lead",
+            "spend": 410.87,
+            "lead": 230,
+            "cpl": 1.79,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "google_campaigns": [
+          {
+            "name": "[Performance Max] - Sigep",
+            "spend": 445.32,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          },
+          {
+            "name": "[Performance Max]",
+            "spend": 304.96,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          }
+        ]
+      },
+      {
+        "id": "handv",
+        "name": "H&V",
+        "spend_window": 888.94,
+        "spend_y": 50.51,
+        "contatti_window": 318,
+        "contatti_y": 22,
+        "cpl_window": 2.8,
+        "window_days": 15,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "trend_pct": -3.3,
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 26,33 € (media 7gg 28,48 €, -7,5%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni H&V mantiene una traiettoria di crociera (-3% tra prima e seconda metà del periodo): 888,94 € di investimento distribuiti su 15 giorni effettivi, a un ritmo medio di 59,26 € al giorno, con la giornata di massima erogazione di domenica a 71,25 €.</p><p>Sul fronte conversioni il periodo restituisce <strong>318 contatti generati</strong> a un CPL medio di <strong>2,80 €</strong> — un costo per lead molto efficiente considerato l'investimento medio di 59,26 € al giorno. Il mix di acquisizione si divide tra <strong>Meta</strong> con 318 contatti a CPL 1,43 € e <strong>Google</strong> con 435,78 € di spesa senza contatti attribuiti. Tra le conversioni di ieri sono entrati 22 contatti, in linea con la media del periodo.</p><p>In uno scenario competitivo che continua a comprimere i margini di efficienza, mantenere questa cadenza significa difendere il CPL attuale senza forzare il sistema: la base dati che stiamo costruendo nel periodo è coerente con il piano di acquisizione concordato ed è la fondazione su cui si misurerà la stagione.</p>",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=343882111507930",
+        "ad_url_google": "https://ads.google.com/aw/campaigns?__c=8162271235",
+        "meta_campaigns": [
+          {
+            "name": "[F] - MONTAGNA OFFERTE",
+            "spend": 241.55,
+            "lead": 160,
+            "cpl": 1.51,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "[F] - MONTAGNA STRUTTURE",
+            "spend": 240.86,
+            "lead": 176,
+            "cpl": 1.37,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "google_campaigns": [
+          {
+            "name": "Performance Max - Montagna",
+            "spend": 305.48,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          },
+          {
+            "name": "Performance Max Estate",
+            "spend": 154.72,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          }
+        ]
+      },
+      {
+        "id": "brora",
+        "name": "BRORA",
+        "spend_window": 764.16,
+        "spend_y": 46.87,
+        "contatti_window": 423,
+        "contatti_y": 35,
+        "cpl_window": 1.81,
+        "window_days": 15,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "trend_pct": 1.4,
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 46,87 € (media 7gg 51,92 €, -9,7%) · 35 contatti (CPL 1,34 €)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni BRORA mantiene una traiettoria di crociera (+1% tra prima e seconda metà del periodo): 764,16 € di investimento distribuiti su 15 giorni effettivi, a un ritmo medio di 50,94 € al giorno, con la giornata di massima erogazione di domenica a 64,30 €.</p><p>Sul fronte conversioni il periodo restituisce <strong>423 contatti generati</strong> a un CPL medio di <strong>1,81 €</strong> — un costo per lead molto efficiente considerato l'investimento medio di 50,94 € al giorno. L'intero volume di contatti è stato lavorato sul canale <strong>Meta</strong> a CPL 1,81 €. Tra le conversioni di ieri sono entrati 35 contatti, in linea con la media del periodo.</p><p>In uno scenario competitivo che continua a comprimere i margini di efficienza, mantenere questa cadenza significa difendere il CPL attuale senza forzare il sistema: la base dati che stiamo costruendo nel periodo è coerente con il piano di acquisizione concordato ed è la fondazione su cui si misurerà la stagione.</p>",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=508414914703199",
+        "ad_url_google": null,
+        "meta_campaigns": [
+          {
+            "name": "Summer 2027",
+            "spend": 815.59,
+            "lead": 452,
+            "cpl": 1.8,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "google_campaigns": []
+      },
+      {
+        "id": "olimpic",
+        "name": "OLIMPIC",
+        "spend_window": 751.31,
+        "spend_y": 52.06,
+        "contatti_window": 113,
+        "contatti_y": 13,
+        "cpl_window": 6.65,
+        "window_days": 15,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "trend_pct": -3.8,
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 26,82 € (media 7gg 24,14 €, +11,1%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni OLIMPIC mantiene una traiettoria di crociera (-4% tra prima e seconda metà del periodo): 751,31 € di investimento distribuiti su 15 giorni effettivi, a un ritmo medio di 50,09 € al giorno, con la giornata di massima erogazione di venerdì a 68,11 €.</p><p>Sul fronte conversioni il periodo restituisce <strong>113 contatti generati</strong> a un CPL medio di <strong>6,65 €</strong> — un costo per lead in linea con il benchmark di settore considerato l'investimento medio di 50,09 € al giorno. Il mix di acquisizione si divide tra <strong>Meta</strong> con 113 contatti a CPL 3,39 € e <strong>Google</strong> con 367,93 € di spesa senza contatti attribuiti. Tra le conversioni di ieri sono entrati 13 contatti, in linea con la media del periodo.</p><p>In uno scenario competitivo che continua a comprimere i margini di efficienza, mantenere questa cadenza significa difendere il CPL attuale senza forzare il sistema: la base dati che stiamo costruendo nel periodo è coerente con il piano di acquisizione concordato ed è la fondazione su cui si misurerà la stagione.</p>",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=2855621041150238",
+        "ad_url_google": "https://ads.google.com/aw/campaigns?__c=8819917013",
+        "meta_campaigns": [
+          {
+            "name": "Summer 2027",
+            "spend": 412.32,
+            "lead": 116,
+            "cpl": 3.55,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "google_campaigns": [
+          {
+            "name": "Leads-Performance Max -  Generica",
+            "spend": 395.54,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          }
+        ]
+      },
+      {
+        "id": "helios",
+        "name": "HELIOS",
+        "spend_window": 749.64,
+        "spend_y": 47.5,
+        "contatti_window": 230,
+        "contatti_y": 20,
+        "cpl_window": 3.26,
+        "window_days": 15,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "trend_pct": 1.3,
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 37,02 € (media 7gg 41,32 €, -10,4%) · 20 contatti (CPL 1,85 €)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni HELIOS mantiene una traiettoria di crociera (+1% tra prima e seconda metà del periodo): 749,64 € di investimento distribuiti su 15 giorni effettivi, a un ritmo medio di 49,98 € al giorno, con la giornata di massima erogazione di sabato a 66,79 €.</p><p>Sul fronte conversioni il periodo restituisce <strong>230 contatti generati</strong> a un CPL medio di <strong>3,26 €</strong> — un costo per lead molto efficiente considerato l'investimento medio di 49,98 € al giorno. Il mix di acquisizione si divide tra <strong>Meta</strong> con 230 contatti a CPL 2,63 € e <strong>Google</strong> con 144,93 € di spesa senza contatti attribuiti. Tra le conversioni di ieri sono entrati 20 contatti, in linea con la media del periodo.</p><p>In uno scenario competitivo che continua a comprimere i margini di efficienza, mantenere questa cadenza significa difendere il CPL attuale senza forzare il sistema: la base dati che stiamo costruendo nel periodo è coerente con il piano di acquisizione concordato ed è la fondazione su cui si misurerà la stagione.</p>",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=1515205043021222",
+        "ad_url_google": "https://ads.google.com/aw/campaigns?__c=1113563903",
+        "meta_campaigns": [
+          {
+            "name": "Estate 2027 - Engage",
+            "spend": 489.91,
+            "lead": 204,
+            "cpl": 2.4,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "Estate 2027 - Retargeting",
+            "spend": 160.53,
+            "lead": 44,
+            "cpl": 3.65,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "google_campaigns": [
+          {
+            "name": "Leads-Performance Max - Estate",
+            "spend": 154.78,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          }
+        ]
+      },
+      {
+        "id": "mauritius",
+        "name": "MAURITIUS",
+        "spend_window": 591.4,
+        "spend_y": 30.16,
+        "contatti_window": 363,
+        "contatti_y": 33,
+        "cpl_window": 1.63,
+        "window_days": 15,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "trend_pct": -3.3,
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 18,25 € (media 7gg 20,91 €, -12,7%) · 33 contatti (CPL 0,55 €)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni MAURITIUS mantiene una traiettoria di crociera (-3% tra prima e seconda metà del periodo): 591,40 € di investimento distribuiti su 15 giorni effettivi, a un ritmo medio di 39,43 € al giorno, con la giornata di massima erogazione di martedì a 53,03 €.</p><p>Sul fronte conversioni il periodo restituisce <strong>363 contatti generati</strong> a un CPL medio di <strong>1,63 €</strong> — un costo per lead molto efficiente considerato l'investimento medio di 39,43 € al giorno. Il mix di acquisizione si divide tra <strong>Meta</strong> con 363 contatti a CPL 0,82 € e <strong>Google</strong> con 295,09 € di spesa senza contatti attribuiti. Tra le conversioni di ieri sono entrati 33 contatti, in linea con la media del periodo.</p><p>In uno scenario competitivo che continua a comprimere i margini di efficienza, mantenere questa cadenza significa difendere il CPL attuale senza forzare il sistema: la base dati che stiamo costruendo nel periodo è coerente con il piano di acquisizione concordato ed è la fondazione su cui si misurerà la stagione.</p>",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=574208703469432",
+        "ad_url_google": "https://ads.google.com/aw/campaigns?__c=6782867092",
+        "meta_campaigns": [
+          {
+            "name": "Summer 2027",
+            "spend": 315.56,
+            "lead": 382,
+            "cpl": 0.83,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "google_campaigns": [
+          {
+            "name": "[MF] - Performance Max - Estate",
+            "spend": 230.6,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          },
+          {
+            "name": "[MF] - Performance Max - Home",
+            "spend": 80.42,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          },
+          {
+            "name": "[MF] - Brand",
+            "spend": 3.05,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          }
+        ]
+      },
+      {
+        "id": "sogno",
+        "name": "SOGNO",
+        "spend_window": 477.28,
+        "spend_y": 28.42,
+        "contatti_window": 208,
+        "contatti_y": 18,
+        "cpl_window": 2.29,
+        "window_days": 15,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "trend_pct": 4.2,
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 21,83 € (media 7gg 22,88 €, -4,6%) · 18 contatti (CPL 1,21 €)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni SOGNO mantiene una traiettoria di crociera (+4% tra prima e seconda metà del periodo): 477,28 € di investimento distribuiti su 15 giorni effettivi, a un ritmo medio di 31,82 € al giorno, con la giornata di massima erogazione di domenica a 37,61 €.</p><p>Sul fronte conversioni il periodo restituisce <strong>208 contatti generati</strong> a un CPL medio di <strong>2,29 €</strong> — un costo per lead molto efficiente considerato l'investimento medio di 31,82 € al giorno. Il mix di acquisizione si divide tra <strong>Meta</strong> con 208 contatti a CPL 1,61 € e <strong>Google</strong> con 142,57 € di spesa senza contatti attribuiti. Tra le conversioni di ieri sono entrati 18 contatti, in linea con la media del periodo.</p><p>In uno scenario competitivo che continua a comprimere i margini di efficienza, mantenere questa cadenza significa difendere il CPL attuale senza forzare il sistema: la base dati che stiamo costruendo nel periodo è coerente con il piano di acquisizione concordato ed è la fondazione su cui si misurerà la stagione.</p>",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=737254889441352",
+        "ad_url_google": "https://ads.google.com/aw/campaigns?__c=3441889884",
+        "meta_campaigns": [
+          {
+            "name": "Sogno · Estate 2027 · Lead",
+            "spend": 358.73,
+            "lead": 219,
+            "cpl": 1.64,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "google_campaigns": [
+          {
+            "name": "Performance Max - Estate",
+            "spend": 152.82,
+            "lead": null,
+            "cpl": null,
+            "active": true,
+            "status": null
+          }
+        ]
+      },
+      {
+        "id": "beefamily-2",
+        "name": "BEEFAMILY 2",
+        "spend_window": 343.26,
+        "spend_y": 41.12,
+        "contatti_window": 54,
+        "contatti_y": 9,
+        "cpl_window": 6.36,
+        "window_days": 15,
+        "trend_arrow": "↑",
+        "trend_label": "in crescita",
+        "trend_pct": 1712.3,
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 41,12 € (media 7gg 40,90 €, +0,5%) · 9 contatti (CPL 4,57 €)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni BEEFAMILY 2 accelera in modo netto: la spesa della seconda metà del periodo cresce del 1712% rispetto alla prima, portando il totale a 343,26 € con un ritmo medio di 22,88 € al giorno, con la giornata di massima erogazione di venerdì a 50,12 €.</p><p>Sul fronte conversioni il periodo restituisce <strong>54 contatti generati</strong> a un CPL medio di <strong>6,36 €</strong> — un costo per lead in linea con il benchmark di settore considerato l'investimento medio di 22,88 € al giorno. L'intero volume di contatti è stato lavorato sul canale <strong>Meta</strong> a CPL 6,36 €. Tra le conversioni di ieri sono entrati 9 contatti, in linea con la media del periodo.</p><p>L'accelerazione in corso va sostenuta con un'attenta lettura della frequency e del CPL giornaliero: in fase di pressione competitiva crescente, la sostenibilità della curva dipende dalla rotazione tempestiva dell'asset creativo, prima che il pubblico mostri segnali di saturazione.</p>",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=1506205527775161",
+        "ad_url_google": null,
+        "meta_campaigns": [
+          {
+            "name": "WEBINAR 12 GEN — Iscrizioni",
+            "spend": 343.26,
+            "lead": 54,
+            "cpl": 6.36,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "google_campaigns": []
+      }
+    ],
+    "recap": "Bee Family — Daily Check del 30/12/2026\n22 account attivi su 38 · 0 ROSSO · 2 GIALLO · 20 VERDE · 16 NERO\nSpending: 1.147,27 € · Contatti: 428 · CPL medio: 2,68 €\nDashboard cliente: https://advfmosca.github.io/dashboard-di-controllo/beefamily.html"
+  },
+  "aghc": {
+    "kpi": {
+      "actives": 13,
+      "total": 15,
+      "total_spend_y": 442.16,
+      "total_spend_window": 6428.99,
+      "window_days": 15
+    },
+    "cards": [
+      {
+        "id": "1432341844596179",
+        "name": "MARE",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=1432341844596179",
+        "ad_url_tiktok": "https://ads.tiktok.com/i18n/dashboard?aadvid=7498679494010667009",
+        "has_tiktok": true,
+        "spend_y": 40.86,
+        "spend_window": 676.16,
+        "spend_window_meta": 376.19,
+        "spend_window_tiktok": 299.97,
+        "contatti_y": 0,
+        "active_days": 15,
+        "zero_days": 0,
+        "trend_pct": -20.38,
+        "trend_arrow": "↓",
+        "trend_label": "in calo",
+        "status": {
+          "color": "red",
+          "label": "Spesa anomala alta",
+          "reason": "Spesi 40,86 € vs media 7gg 22,62 € (+80,6%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni MARE mantiene una traiettoria di crociera (-20% tra prima e seconda metà del periodo): 676,16 € di investimento distribuiti su 15 giorni effettivi di erogazione, a un ritmo medio di 45,08 € al giorno, con la giornata di massima erogazione di venerdì a 31,50 €.</p><p>L'analisi della visibilità del periodo restituisce <strong>147.029 impression</strong> che hanno raggiunto <strong>5.420 persone uniche</strong>, <strong>40.759 interazioni</strong> con la pagina e <strong>6.662 click</strong> — di cui 899 con atterraggio sul sito. Il rapporto interazioni/impression del 27.7% colloca l'account <strong>sopra il benchmark di categoria</strong> per il segmento hospitality. Il mix di investimento vede <strong>TikTok al 44%</strong> (299,97 €) come secondo canale di presidio sul target sotto i 35 anni, mentre Meta lavora il pubblico storico del brand.</p><p>In uno scenario competitivo che continua a comprimere i margini di visibilità, mantenere questa cadenza significa preservare il presidio sui canali principali senza forzature: la base dati che stiamo costruendo nel periodo è quella su cui si fonderà la lettura della stagione, ed è coerente con il piano media concordato.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 30.59,
+            "impressions": 10090,
+            "reach": 3789,
+            "page_engagement": 2212,
+            "clicks": 347,
+            "lpv": 106
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 28.42,
+            "impressions": 9127,
+            "reach": 3264,
+            "page_engagement": 1637,
+            "clicks": 230,
+            "lpv": 83
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 31.5,
+            "impressions": 10334,
+            "reach": 4010,
+            "page_engagement": 2318,
+            "clicks": 489,
+            "lpv": 91
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 20.54,
+            "impressions": 7689,
+            "reach": 3402,
+            "page_engagement": 2092,
+            "clicks": 342,
+            "lpv": 91
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 30.98,
+            "impressions": 12439,
+            "reach": 4532,
+            "page_engagement": 3765,
+            "clicks": 561,
+            "lpv": 96
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 24.78,
+            "impressions": 10586,
+            "reach": 3827,
+            "page_engagement": 3140,
+            "clicks": 593,
+            "lpv": 103
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 30.15,
+            "impressions": 12632,
+            "reach": 4924,
+            "page_engagement": 3378,
+            "clicks": 699,
+            "lpv": 97
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 25.73,
+            "impressions": 10624,
+            "reach": 4196,
+            "page_engagement": 2861,
+            "clicks": 492,
+            "lpv": 81
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 28.34,
+            "impressions": 12559,
+            "reach": 4514,
+            "page_engagement": 2545,
+            "clicks": 560,
+            "lpv": 103
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 19.73,
+            "impressions": 8663,
+            "reach": 4635,
+            "page_engagement": 2613,
+            "clicks": 443,
+            "lpv": 5
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 18.61,
+            "impressions": 9086,
+            "reach": 5420,
+            "page_engagement": 3099,
+            "clicks": 514,
+            "lpv": 8
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 22.33,
+            "impressions": 9787,
+            "reach": 4880,
+            "page_engagement": 2513,
+            "clicks": 462,
+            "lpv": 13
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 22.23,
+            "impressions": 7914,
+            "reach": 4068,
+            "page_engagement": 2415,
+            "clicks": 389,
+            "lpv": 10
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 21.39,
+            "impressions": 8307,
+            "reach": 4188,
+            "page_engagement": 3213,
+            "clicks": 288,
+            "lpv": 6
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 20.87,
+            "impressions": 7192,
+            "reach": 3360,
+            "page_engagement": 2958,
+            "clicks": 253,
+            "lpv": 6
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 147029,
+          "reach_window": 5420,
+          "clicks_window": 6662,
+          "lpv_window": 899,
+          "page_eng_window": 40759,
+          "impressions_y": 7192,
+          "reach_y": 3360,
+          "clicks_y": 253,
+          "lpv_y": 6,
+          "page_eng_y": 2958
+        },
+        "budget": {
+          "year": 2026,
+          "name": null,
+          "budget_annuale": 14400,
+          "ytd_spent": 7875.14,
+          "residuo": 6524.86,
+          "budget_pct": 54.7
+        },
+        "budget_structures": null,
+        "meta_campaigns": [
+          {
+            "name": "AGHC | CONVERSIONI 80% | Mare Hotel",
+            "spend": 241.37,
+            "lead": 1,
+            "cpl": 241.37,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO | Mare Hotel · Buoni Regalo Ristoranti",
+            "spend": 77.9,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | AON 20% | Mare Hotel",
+            "spend": 56.92,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "tiktok_campaigns": []
+      },
+      {
+        "id": "911357333863123",
+        "name": "DELLA PIANA",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=911357333863123",
+        "ad_url_tiktok": "https://ads.tiktok.com/i18n/dashboard?aadvid=7504967007843319824",
+        "has_tiktok": true,
+        "spend_y": 39.75,
+        "spend_window": 592.2,
+        "spend_window_meta": 292.19,
+        "spend_window_tiktok": 300.01,
+        "contatti_y": 0,
+        "active_days": 15,
+        "zero_days": 0,
+        "trend_pct": -0.39,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "status": {
+          "color": "red",
+          "label": "Spesa anomala alta",
+          "reason": "Spesi 39,75 € vs media 7gg 19,40 € (+104,9%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni DELLA PIANA mantiene una traiettoria di crociera (-0% tra prima e seconda metà del periodo): 592,20 € di investimento distribuiti su 15 giorni effettivi di erogazione, a un ritmo medio di 39,48 € al giorno, con la giornata di massima erogazione di mercoledì a 22,73 €.</p><p>L'analisi della visibilità del periodo restituisce <strong>88.535 impression</strong> che hanno raggiunto <strong>4.173 persone uniche</strong>, <strong>7.753 interazioni</strong> con la pagina e <strong>2.484 click</strong> — di cui 515 con atterraggio sul sito. Il rapporto interazioni/impression del 8.8% segnala <strong>spazio di miglioramento</strong> sull'efficacia del messaggio. Il mix di investimento vede <strong>TikTok al 51%</strong> (300,01 €) come secondo canale di presidio sul target sotto i 35 anni, mentre Meta lavora il pubblico storico del brand.</p><p>In uno scenario competitivo che continua a comprimere i margini di visibilità, mantenere questa cadenza significa preservare il presidio sui canali principali senza forzature: la base dati che stiamo costruendo nel periodo è quella su cui si fonderà la lettura della stagione, ed è coerente con il piano media concordato.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 18.72,
+            "impressions": 2596,
+            "reach": 1253,
+            "page_engagement": 503,
+            "clicks": 109,
+            "lpv": 33
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 18.82,
+            "impressions": 3284,
+            "reach": 2218,
+            "page_engagement": 867,
+            "clicks": 154,
+            "lpv": 34
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 21.35,
+            "impressions": 4543,
+            "reach": 2326,
+            "page_engagement": 368,
+            "clicks": 158,
+            "lpv": 47
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 17.49,
+            "impressions": 4074,
+            "reach": 2285,
+            "page_engagement": 267,
+            "clicks": 135,
+            "lpv": 35
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 22.28,
+            "impressions": 5302,
+            "reach": 2576,
+            "page_engagement": 648,
+            "clicks": 166,
+            "lpv": 37
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 19.33,
+            "impressions": 5237,
+            "reach": 3066,
+            "page_engagement": 334,
+            "clicks": 134,
+            "lpv": 30
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 18.65,
+            "impressions": 4714,
+            "reach": 2502,
+            "page_engagement": 386,
+            "clicks": 138,
+            "lpv": 19
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 22.73,
+            "impressions": 6164,
+            "reach": 3020,
+            "page_engagement": 458,
+            "clicks": 172,
+            "lpv": 31
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 19.58,
+            "impressions": 6221,
+            "reach": 2866,
+            "page_engagement": 487,
+            "clicks": 184,
+            "lpv": 25
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 18.56,
+            "impressions": 7905,
+            "reach": 3879,
+            "page_engagement": 408,
+            "clicks": 170,
+            "lpv": 41
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 14.03,
+            "impressions": 6273,
+            "reach": 3075,
+            "page_engagement": 313,
+            "clicks": 142,
+            "lpv": 24
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 20.23,
+            "impressions": 8104,
+            "reach": 3866,
+            "page_engagement": 831,
+            "clicks": 220,
+            "lpv": 40
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 19.61,
+            "impressions": 8213,
+            "reach": 4030,
+            "page_engagement": 849,
+            "clicks": 239,
+            "lpv": 39
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 21.07,
+            "impressions": 8167,
+            "reach": 4173,
+            "page_engagement": 539,
+            "clicks": 189,
+            "lpv": 41
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 19.74,
+            "impressions": 7738,
+            "reach": 3500,
+            "page_engagement": 495,
+            "clicks": 174,
+            "lpv": 39
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 88535,
+          "reach_window": 4173,
+          "clicks_window": 2484,
+          "lpv_window": 515,
+          "page_eng_window": 7753,
+          "impressions_y": 7738,
+          "reach_y": 3500,
+          "clicks_y": 174,
+          "lpv_y": 39,
+          "page_eng_y": 495
+        },
+        "budget": {
+          "year": 2026,
+          "name": null,
+          "budget_annuale": 17000,
+          "ytd_spent": 4863.85,
+          "residuo": 12136.15,
+          "budget_pct": 28.6
+        },
+        "budget_structures": null,
+        "meta_campaigns": [
+          {
+            "name": "AGHC | AON 75% | Della Piana",
+            "spend": 219.28,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO 25% | Della Piana",
+            "spend": 72.91,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "tiktok_campaigns": []
+      },
+      {
+        "id": "1849759899186169",
+        "name": "VILLA GIADA",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=1849759899186169",
+        "ad_url_tiktok": "https://ads.tiktok.com/i18n/dashboard?aadvid=7626418949391351815",
+        "has_tiktok": true,
+        "spend_y": 40.08,
+        "spend_window": 574.99,
+        "spend_window_meta": 274.96,
+        "spend_window_tiktok": 300.03,
+        "contatti_y": 0,
+        "active_days": 15,
+        "zero_days": 0,
+        "trend_pct": -3.72,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "status": {
+          "color": "red",
+          "label": "Spesa anomala alta",
+          "reason": "Spesi 40,08 € vs media 7gg 17,71 € (+126,3%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni VILLA GIADA mantiene una traiettoria di crociera (-4% tra prima e seconda metà del periodo): 574,99 € di investimento distribuiti su 15 giorni effettivi di erogazione, a un ritmo medio di 38,33 € al giorno, con la giornata di massima erogazione di domenica a 22,90 €.</p><p>L'analisi della visibilità del periodo restituisce <strong>91.343 impression</strong> che hanno raggiunto <strong>2.678 persone uniche</strong>, <strong>14.072 interazioni</strong> con la pagina e <strong>3.311 click</strong> — di cui 1.041 con atterraggio sul sito. Il rapporto interazioni/impression del 15.4% si colloca <strong>in linea con il benchmark</strong> di settore. Il mix di investimento vede <strong>TikTok al 52%</strong> (300,03 €) come secondo canale di presidio sul target sotto i 35 anni, mentre Meta lavora il pubblico storico del brand.</p><p>In uno scenario competitivo che continua a comprimere i margini di visibilità, mantenere questa cadenza significa preservare il presidio sui canali principali senza forzature: la base dati che stiamo costruendo nel periodo è quella su cui si fonderà la lettura della stagione, ed è coerente con il piano media concordato.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 15.84,
+            "impressions": 3771,
+            "reach": 1505,
+            "page_engagement": 378,
+            "clicks": 96,
+            "lpv": 26
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 19.61,
+            "impressions": 5184,
+            "reach": 1478,
+            "page_engagement": 863,
+            "clicks": 206,
+            "lpv": 25
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 18.75,
+            "impressions": 4914,
+            "reach": 1578,
+            "page_engagement": 866,
+            "clicks": 216,
+            "lpv": 47
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 16.45,
+            "impressions": 4317,
+            "reach": 1860,
+            "page_engagement": 601,
+            "clicks": 137,
+            "lpv": 50
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 22.9,
+            "impressions": 7198,
+            "reach": 2213,
+            "page_engagement": 1143,
+            "clicks": 290,
+            "lpv": 70
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 17.86,
+            "impressions": 5734,
+            "reach": 1885,
+            "page_engagement": 813,
+            "clicks": 215,
+            "lpv": 48
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 19.5,
+            "impressions": 6224,
+            "reach": 1930,
+            "page_engagement": 1186,
+            "clicks": 245,
+            "lpv": 98
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 18.08,
+            "impressions": 6146,
+            "reach": 2025,
+            "page_engagement": 944,
+            "clicks": 201,
+            "lpv": 46
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 16.62,
+            "impressions": 5550,
+            "reach": 2132,
+            "page_engagement": 768,
+            "clicks": 202,
+            "lpv": 45
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 18.48,
+            "impressions": 6750,
+            "reach": 2135,
+            "page_engagement": 1157,
+            "clicks": 230,
+            "lpv": 110
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 14.65,
+            "impressions": 5507,
+            "reach": 2199,
+            "page_engagement": 497,
+            "clicks": 110,
+            "lpv": 58
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 20.23,
+            "impressions": 7708,
+            "reach": 2360,
+            "page_engagement": 1459,
+            "clicks": 315,
+            "lpv": 116
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 21.75,
+            "impressions": 8871,
+            "reach": 2678,
+            "page_engagement": 1436,
+            "clicks": 370,
+            "lpv": 113
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 14.18,
+            "impressions": 5824,
+            "reach": 2190,
+            "page_engagement": 711,
+            "clicks": 186,
+            "lpv": 98
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 20.06,
+            "impressions": 7645,
+            "reach": 2333,
+            "page_engagement": 1250,
+            "clicks": 292,
+            "lpv": 91
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 91343,
+          "reach_window": 2678,
+          "clicks_window": 3311,
+          "lpv_window": 1041,
+          "page_eng_window": 14072,
+          "impressions_y": 7645,
+          "reach_y": 2333,
+          "clicks_y": 292,
+          "lpv_y": 91,
+          "page_eng_y": 1250
+        },
+        "budget": {
+          "year": 2026,
+          "name": null,
+          "budget_annuale": 21600,
+          "ytd_spent": 6828.17,
+          "residuo": 14771.83,
+          "budget_pct": 31.6
+        },
+        "budget_structures": null,
+        "meta_campaigns": [
+          {
+            "name": "AGHC | AON | Villa Giada | Prossimità 15km",
+            "spend": 151.51,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | AON 75% | Villa Giada",
+            "spend": 89.88,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO 25% | Villa Giada",
+            "spend": 33.57,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "tiktok_campaigns": []
+      },
+      {
+        "id": "687349689221880",
+        "name": "LUNETTA",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=687349689221880",
+        "ad_url_tiktok": "https://ads.tiktok.com/i18n/dashboard?aadvid=7498330316248203280",
+        "has_tiktok": true,
+        "spend_y": 69.7,
+        "spend_window": 1040.39,
+        "spend_window_meta": 740.35,
+        "spend_window_tiktok": 300.04,
+        "contatti_y": 0,
+        "active_days": 15,
+        "zero_days": 0,
+        "trend_pct": 6.33,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "status": {
+          "color": "yellow",
+          "label": "Spesa in salita",
+          "reason": "Spesi 69,70 € vs media 7gg 50,92 € (+36,9%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni LUNETTA mantiene una traiettoria di crociera (+6% tra prima e seconda metà del periodo): 1.040,39 € di investimento distribuiti su 15 giorni effettivi di erogazione, a un ritmo medio di 69,36 € al giorno, con la giornata di massima erogazione di giovedì a 60,48 €.</p><p>L'analisi della visibilità del periodo restituisce <strong>454.325 impression</strong> che hanno raggiunto <strong>28.004 persone uniche</strong>, <strong>199.223 interazioni</strong> con la pagina e <strong>7.903 click</strong> — di cui 3.464 con atterraggio sul sito. Il rapporto interazioni/impression del 43.9% colloca l'account <strong>sopra il benchmark di categoria</strong> per il segmento hospitality. Il mix di investimento vede <strong>TikTok al 29%</strong> (300,04 €) come secondo canale di presidio sul target sotto i 35 anni, mentre Meta lavora il pubblico storico del brand.</p><p>In uno scenario competitivo che continua a comprimere i margini di visibilità, mantenere questa cadenza significa preservare il presidio sui canali principali senza forzature: la base dati che stiamo costruendo nel periodo è quella su cui si fonderà la lettura della stagione, ed è coerente con il piano media concordato.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 26.15,
+            "impressions": 15247,
+            "reach": 8582,
+            "page_engagement": 3774,
+            "clicks": 335,
+            "lpv": 173
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 60.48,
+            "impressions": 27942,
+            "reach": 18817,
+            "page_engagement": 9579,
+            "clicks": 781,
+            "lpv": 238
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 52.93,
+            "impressions": 22603,
+            "reach": 13853,
+            "page_engagement": 9093,
+            "clicks": 537,
+            "lpv": 208
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 35.09,
+            "impressions": 16493,
+            "reach": 9553,
+            "page_engagement": 7397,
+            "clicks": 265,
+            "lpv": 133
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 58.85,
+            "impressions": 31543,
+            "reach": 19938,
+            "page_engagement": 14610,
+            "clicks": 497,
+            "lpv": 249
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 52.36,
+            "impressions": 29337,
+            "reach": 17419,
+            "page_engagement": 13136,
+            "clicks": 462,
+            "lpv": 194
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 48.36,
+            "impressions": 29825,
+            "reach": 17158,
+            "page_engagement": 12560,
+            "clicks": 450,
+            "lpv": 186
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 53.3,
+            "impressions": 29579,
+            "reach": 18434,
+            "page_engagement": 13537,
+            "clicks": 584,
+            "lpv": 273
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 45.15,
+            "impressions": 25529,
+            "reach": 16330,
+            "page_engagement": 11787,
+            "clicks": 452,
+            "lpv": 198
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 56.73,
+            "impressions": 35607,
+            "reach": 23622,
+            "page_engagement": 16464,
+            "clicks": 612,
+            "lpv": 290
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 39.4,
+            "impressions": 28402,
+            "reach": 20034,
+            "page_engagement": 13830,
+            "clicks": 406,
+            "lpv": 177
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 57.44,
+            "impressions": 43863,
+            "reach": 28004,
+            "page_engagement": 20035,
+            "clicks": 731,
+            "lpv": 347
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 55.71,
+            "impressions": 43566,
+            "reach": 27254,
+            "page_engagement": 19679,
+            "clicks": 635,
+            "lpv": 248
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 48.72,
+            "impressions": 37474,
+            "reach": 24139,
+            "page_engagement": 17483,
+            "clicks": 539,
+            "lpv": 228
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 49.68,
+            "impressions": 37315,
+            "reach": 22683,
+            "page_engagement": 16259,
+            "clicks": 617,
+            "lpv": 322
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 454325,
+          "reach_window": 28004,
+          "clicks_window": 7903,
+          "lpv_window": 3464,
+          "page_eng_window": 199223,
+          "impressions_y": 37315,
+          "reach_y": 22683,
+          "clicks_y": 617,
+          "lpv_y": 322,
+          "page_eng_y": 16259
+        },
+        "budget": {
+          "year": 2026,
+          "name": null,
+          "budget_annuale": 18000,
+          "ytd_spent": 8434.64,
+          "residuo": 9565.36,
+          "budget_pct": 46.9
+        },
+        "budget_structures": null,
+        "meta_campaigns": [
+          {
+            "name": "AGHC | AON 75% | Hotel Lunetta",
+            "spend": 546.44,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO 25% | Hotel Lunetta",
+            "spend": 193.91,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "tiktok_campaigns": []
+      },
+      {
+        "id": "1201395876543423",
+        "name": "ALTAFIUMARA",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=1201395876543423",
+        "ad_url_tiktok": null,
+        "has_tiktok": false,
+        "spend_y": 12.09,
+        "spend_window": 148.47,
+        "spend_window_meta": 148.47,
+        "spend_window_tiktok": 0,
+        "contatti_y": 0,
+        "active_days": 15,
+        "zero_days": 0,
+        "trend_pct": -6.46,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "status": {
+          "color": "yellow",
+          "label": "Spesa in salita",
+          "reason": "Spesi 12,09 € vs media 7gg 9,23 € (+31,0%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni ALTAFIUMARA mantiene una traiettoria di crociera (-6% tra prima e seconda metà del periodo): 148,47 € di investimento distribuiti su 15 giorni effettivi di erogazione, a un ritmo medio di 9,90 € al giorno, con la giornata di massima erogazione di domenica a 13,42 €.</p><p>L'analisi della visibilità del periodo restituisce <strong>52.463 impression</strong> che hanno raggiunto <strong>3.291 persone uniche</strong>, <strong>13.017 interazioni</strong> con la pagina e <strong>2.528 click</strong> — di cui 658 con atterraggio sul sito. Il rapporto interazioni/impression del 24.8% colloca l'account <strong>sopra il benchmark di categoria</strong> per il segmento hospitality.</p><p>In uno scenario competitivo che continua a comprimere i margini di visibilità, mantenere questa cadenza significa preservare il presidio sui canali principali senza forzature: la base dati che stiamo costruendo nel periodo è quella su cui si fonderà la lettura della stagione, ed è coerente con il piano media concordato.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 6.9,
+            "impressions": 2190,
+            "reach": 1279,
+            "page_engagement": 256,
+            "clicks": 99,
+            "lpv": 17
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 10.83,
+            "impressions": 2047,
+            "reach": 1309,
+            "page_engagement": 185,
+            "clicks": 94,
+            "lpv": 16
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 11.56,
+            "impressions": 2564,
+            "reach": 1438,
+            "page_engagement": 390,
+            "clicks": 103,
+            "lpv": 21
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 9.17,
+            "impressions": 2428,
+            "reach": 1193,
+            "page_engagement": 705,
+            "clicks": 136,
+            "lpv": 35
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 13.42,
+            "impressions": 3816,
+            "reach": 2224,
+            "page_engagement": 1361,
+            "clicks": 227,
+            "lpv": 72
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 10.21,
+            "impressions": 3493,
+            "reach": 2290,
+            "page_engagement": 858,
+            "clicks": 128,
+            "lpv": 27
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 9.67,
+            "impressions": 3393,
+            "reach": 1986,
+            "page_engagement": 1023,
+            "clicks": 213,
+            "lpv": 60
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 10.22,
+            "impressions": 3509,
+            "reach": 2403,
+            "page_engagement": 1162,
+            "clicks": 167,
+            "lpv": 56
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 4.62,
+            "impressions": 2078,
+            "reach": 1205,
+            "page_engagement": 401,
+            "clicks": 82,
+            "lpv": 26
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 11.52,
+            "impressions": 4850,
+            "reach": 2418,
+            "page_engagement": 1073,
+            "clicks": 162,
+            "lpv": 50
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 7.86,
+            "impressions": 3144,
+            "reach": 1659,
+            "page_engagement": 676,
+            "clicks": 153,
+            "lpv": 25
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 11.8,
+            "impressions": 5304,
+            "reach": 2770,
+            "page_engagement": 1587,
+            "clicks": 303,
+            "lpv": 112
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 8.82,
+            "impressions": 3605,
+            "reach": 1806,
+            "page_engagement": 579,
+            "clicks": 162,
+            "lpv": 10
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 9.78,
+            "impressions": 4183,
+            "reach": 2333,
+            "page_engagement": 1181,
+            "clicks": 244,
+            "lpv": 64
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 12.09,
+            "impressions": 5859,
+            "reach": 3291,
+            "page_engagement": 1580,
+            "clicks": 255,
+            "lpv": 67
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 52463,
+          "reach_window": 3291,
+          "clicks_window": 2528,
+          "lpv_window": 658,
+          "page_eng_window": 13017,
+          "impressions_y": 5859,
+          "reach_y": 3291,
+          "clicks_y": 255,
+          "lpv_y": 67,
+          "page_eng_y": 1580
+        },
+        "budget": {
+          "year": 2026,
+          "name": null,
+          "budget_annuale": 23000,
+          "ytd_spent": 4164.22,
+          "residuo": 18835.78,
+          "budget_pct": 18.1
+        },
+        "budget_structures": null,
+        "meta_campaigns": [
+          {
+            "name": "AGHC | AON 75% | Altafiumara",
+            "spend": 111.17,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO 25% | Altafiumara",
+            "spend": 37.3,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "tiktok_campaigns": []
+      },
+      {
+        "id": "30233607946222961",
+        "name": "VILLA ERMELLINA",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=30233607946222961",
+        "ad_url_tiktok": "https://ads.tiktok.com/i18n/dashboard?aadvid=7612666695502118929",
+        "has_tiktok": true,
+        "spend_y": 44.77,
+        "spend_window": 813.5,
+        "spend_window_meta": 813.5,
+        "spend_window_tiktok": 0,
+        "contatti_y": 0,
+        "active_days": 15,
+        "zero_days": 0,
+        "trend_pct": -30.03,
+        "trend_arrow": "↓",
+        "trend_label": "in calo",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 44,77 € (media 7gg 45,24 €, -1,0%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni VILLA ERMELLINA attraversa una fase di raffreddamento: la spesa della seconda metà scende del 30% rispetto alla prima, chiudendo il periodo a 813,50 € totali con una media di 54,23 € al giorno, con la giornata di massima erogazione di domenica a 75,78 €.</p><p>L'analisi della visibilità del periodo restituisce <strong>810.945 impression</strong> che hanno raggiunto <strong>66.633 persone uniche</strong>, <strong>94.023 interazioni</strong> con la pagina e <strong>11.760 click</strong> — di cui 4.216 con atterraggio sul sito. Il rapporto interazioni/impression del 11.6% si colloca <strong>in linea con il benchmark</strong> di settore. Nel periodo è stato presidiato il solo canale Meta, con TikTok in stand-by.</p><p>La contrazione dei volumi richiede un'analisi di scenario: il calo di 30% nella seconda metà del periodo evidenzia una perdita di presenza nelle aste che, se prolungata, rischia di erodere la visibilità organica costruita nelle settimane precedenti.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 63.54,
+            "impressions": 52756,
+            "reach": 28651,
+            "page_engagement": 5757,
+            "clicks": 809,
+            "lpv": 259
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 66.79,
+            "impressions": 51270,
+            "reach": 27954,
+            "page_engagement": 6090,
+            "clicks": 891,
+            "lpv": 310
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 68.47,
+            "impressions": 59474,
+            "reach": 36591,
+            "page_engagement": 5924,
+            "clicks": 897,
+            "lpv": 312
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 64.5,
+            "impressions": 54726,
+            "reach": 34238,
+            "page_engagement": 5397,
+            "clicks": 893,
+            "lpv": 303
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 75.78,
+            "impressions": 58720,
+            "reach": 36623,
+            "page_engagement": 7228,
+            "clicks": 1205,
+            "lpv": 532
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 57.3,
+            "impressions": 48859,
+            "reach": 33614,
+            "page_engagement": 5717,
+            "clicks": 776,
+            "lpv": 286
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 55.66,
+            "impressions": 46052,
+            "reach": 31190,
+            "page_engagement": 5576,
+            "clicks": 756,
+            "lpv": 241
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 54.01,
+            "impressions": 50493,
+            "reach": 35529,
+            "page_engagement": 4646,
+            "clicks": 708,
+            "lpv": 255
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 57.66,
+            "impressions": 51556,
+            "reach": 34933,
+            "page_engagement": 5797,
+            "clicks": 826,
+            "lpv": 278
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 57.15,
+            "impressions": 58247,
+            "reach": 38841,
+            "page_engagement": 6477,
+            "clicks": 989,
+            "lpv": 301
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 45.61,
+            "impressions": 54624,
+            "reach": 37783,
+            "page_engagement": 6294,
+            "clicks": 819,
+            "lpv": 246
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 35.99,
+            "impressions": 51664,
+            "reach": 42591,
+            "page_engagement": 7326,
+            "clicks": 550,
+            "lpv": 243
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 33.53,
+            "impressions": 49524,
+            "reach": 41308,
+            "page_engagement": 7149,
+            "clicks": 539,
+            "lpv": 193
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 32.74,
+            "impressions": 44837,
+            "reach": 36642,
+            "page_engagement": 6472,
+            "clicks": 543,
+            "lpv": 211
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 44.77,
+            "impressions": 78143,
+            "reach": 66633,
+            "page_engagement": 8173,
+            "clicks": 559,
+            "lpv": 246
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 810945,
+          "reach_window": 66633,
+          "clicks_window": 11760,
+          "lpv_window": 4216,
+          "page_eng_window": 94023,
+          "impressions_y": 78143,
+          "reach_y": 66633,
+          "clicks_y": 559,
+          "lpv_y": 246,
+          "page_eng_y": 8173
+        },
+        "budget": {
+          "year": 2026,
+          "name": null,
+          "budget_annuale": 18400,
+          "ytd_spent": 6806.42,
+          "residuo": 11593.58,
+          "budget_pct": 37.0
+        },
+        "budget_structures": null,
+        "meta_campaigns": [
+          {
+            "name": "AGHC | AON 75% | Villa Ermellina",
+            "spend": 299.22,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO | Villa Ermellina Pacchetto Capodanno",
+            "spend": 219.13,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO | Villa Ermellina La Notte Vola",
+            "spend": 150.76,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO 25% | Villa Ermellina",
+            "spend": 95.61,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO | Villa Ermellina Pacchetto Natale",
+            "spend": 48.78,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "tiktok_campaigns": []
+      },
+      {
+        "id": "752450855779035",
+        "name": "MONTEMAGNO",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=752450855779035",
+        "ad_url_tiktok": null,
+        "has_tiktok": false,
+        "spend_y": 43.27,
+        "spend_window": 725.94,
+        "spend_window_meta": 725.94,
+        "spend_window_tiktok": 0,
+        "contatti_y": 0,
+        "active_days": 15,
+        "zero_days": 0,
+        "trend_pct": -1.87,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 43,27 € (media 7gg 48,64 €, -11,0%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni MONTEMAGNO mantiene una traiettoria di crociera (-2% tra prima e seconda metà del periodo): 725,94 € di investimento distribuiti su 15 giorni effettivi di erogazione, a un ritmo medio di 48,40 € al giorno, con la giornata di massima erogazione di domenica a 54,01 €.</p><p>L'analisi della visibilità del periodo restituisce <strong>491.509 impression</strong> che hanno raggiunto <strong>14.793 persone uniche</strong>, <strong>106.914 interazioni</strong> con la pagina e <strong>9.426 click</strong> — di cui 1.420 con atterraggio sul sito. Il rapporto interazioni/impression del 21.8% colloca l'account <strong>sopra il benchmark di categoria</strong> per il segmento hospitality.</p><p>In uno scenario competitivo che continua a comprimere i margini di visibilità, mantenere questa cadenza significa preservare il presidio sui canali principali senza forzature: la base dati che stiamo costruendo nel periodo è quella su cui si fonderà la lettura della stagione, ed è coerente con il piano media concordato.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 43.34,
+            "impressions": 27261,
+            "reach": 8563,
+            "page_engagement": 5629,
+            "clicks": 463,
+            "lpv": 78
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 51.06,
+            "impressions": 34061,
+            "reach": 10444,
+            "page_engagement": 5941,
+            "clicks": 585,
+            "lpv": 84
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 52.39,
+            "impressions": 30039,
+            "reach": 9223,
+            "page_engagement": 4836,
+            "clicks": 554,
+            "lpv": 79
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 46.34,
+            "impressions": 26112,
+            "reach": 5818,
+            "page_engagement": 4341,
+            "clicks": 518,
+            "lpv": 93
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 54.01,
+            "impressions": 29728,
+            "reach": 8386,
+            "page_engagement": 6702,
+            "clicks": 651,
+            "lpv": 103
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 48.14,
+            "impressions": 27702,
+            "reach": 8581,
+            "page_engagement": 6375,
+            "clicks": 563,
+            "lpv": 93
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 46.9,
+            "impressions": 28705,
+            "reach": 8550,
+            "page_engagement": 6086,
+            "clicks": 595,
+            "lpv": 89
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 46.85,
+            "impressions": 27549,
+            "reach": 7906,
+            "page_engagement": 6149,
+            "clicks": 568,
+            "lpv": 99
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 46.87,
+            "impressions": 29391,
+            "reach": 8421,
+            "page_engagement": 6172,
+            "clicks": 554,
+            "lpv": 56
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 53.95,
+            "impressions": 40294,
+            "reach": 13209,
+            "page_engagement": 9881,
+            "clicks": 715,
+            "lpv": 81
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 45.51,
+            "impressions": 40230,
+            "reach": 11490,
+            "page_engagement": 8622,
+            "clicks": 745,
+            "lpv": 88
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 51.42,
+            "impressions": 40901,
+            "reach": 14793,
+            "page_engagement": 10529,
+            "clicks": 777,
+            "lpv": 83
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 47.43,
+            "impressions": 37932,
+            "reach": 11993,
+            "page_engagement": 8826,
+            "clicks": 742,
+            "lpv": 134
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 48.46,
+            "impressions": 37562,
+            "reach": 12541,
+            "page_engagement": 9035,
+            "clicks": 729,
+            "lpv": 138
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 43.27,
+            "impressions": 34042,
+            "reach": 10829,
+            "page_engagement": 7790,
+            "clicks": 667,
+            "lpv": 122
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 491509,
+          "reach_window": 14793,
+          "clicks_window": 9426,
+          "lpv_window": 1420,
+          "page_eng_window": 106914,
+          "impressions_y": 34042,
+          "reach_y": 10829,
+          "clicks_y": 667,
+          "lpv_y": 122,
+          "page_eng_y": 7790
+        },
+        "budget": {
+          "year": 2026,
+          "name": null,
+          "budget_annuale": 22000,
+          "ytd_spent": 4209.3,
+          "residuo": 17790.7,
+          "budget_pct": 19.1
+        },
+        "budget_structures": null,
+        "meta_campaigns": [
+          {
+            "name": "AGHC | AON 75% | Tenuta Montemagno",
+            "spend": 289.35,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO | Cinema in Cantina | Tenuta Montemagno",
+            "spend": 121.77,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO | Le Feste | Tenuta Montemagno",
+            "spend": 100.29,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO 25% | Tenuta Montemagno",
+            "spend": 96.0,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO | Capodanno Pacchetto | Tenuta Montemagno",
+            "spend": 74.32,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO | Capodanno Cenone | Tenuta Montemagno",
+            "spend": 44.21,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "tiktok_campaigns": []
+      },
+      {
+        "id": "1528485957725509",
+        "name": "HANNAH + HANNAH TERRACES",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=1528485957725509",
+        "ad_url_tiktok": null,
+        "has_tiktok": false,
+        "spend_y": 33.25,
+        "spend_window": 511.57,
+        "spend_window_meta": 511.57,
+        "spend_window_tiktok": 0,
+        "contatti_y": 0,
+        "active_days": 15,
+        "zero_days": 0,
+        "trend_pct": -0.83,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 33,25 € (media 7gg 34,08 €, -2,4%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni HANNAH + HANNAH TERRACES mantiene una traiettoria di crociera (-1% tra prima e seconda metà del periodo): 511,57 € di investimento distribuiti su 15 giorni effettivi di erogazione, a un ritmo medio di 34,10 € al giorno, con la giornata di massima erogazione di venerdì a 41,12 €.</p><p>L'analisi della visibilità del periodo restituisce <strong>178.945 impression</strong> che hanno raggiunto <strong>6.882 persone uniche</strong>, <strong>64.090 interazioni</strong> con la pagina e <strong>9.868 click</strong> — di cui 2.171 con atterraggio sul sito. Il rapporto interazioni/impression del 35.8% colloca l'account <strong>sopra il benchmark di categoria</strong> per il segmento hospitality.</p><p>In uno scenario competitivo che continua a comprimere i margini di visibilità, mantenere questa cadenza significa preservare il presidio sui canali principali senza forzature: la base dati che stiamo costruendo nel periodo è quella su cui si fonderà la lettura della stagione, ed è coerente con il piano media concordato.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 23.61,
+            "impressions": 7732,
+            "reach": 3954,
+            "page_engagement": 2741,
+            "clicks": 404,
+            "lpv": 70
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 40.71,
+            "impressions": 12193,
+            "reach": 4674,
+            "page_engagement": 3817,
+            "clicks": 592,
+            "lpv": 162
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 41.12,
+            "impressions": 10463,
+            "reach": 3840,
+            "page_engagement": 4177,
+            "clicks": 671,
+            "lpv": 117
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 29.43,
+            "impressions": 8785,
+            "reach": 3678,
+            "page_engagement": 3195,
+            "clicks": 513,
+            "lpv": 90
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 38.37,
+            "impressions": 11554,
+            "reach": 4957,
+            "page_engagement": 4311,
+            "clicks": 785,
+            "lpv": 190
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 33.36,
+            "impressions": 11686,
+            "reach": 5275,
+            "page_engagement": 3973,
+            "clicks": 657,
+            "lpv": 123
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 33.19,
+            "impressions": 9576,
+            "reach": 4417,
+            "page_engagement": 3649,
+            "clicks": 624,
+            "lpv": 131
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 32.44,
+            "impressions": 9897,
+            "reach": 4607,
+            "page_engagement": 3645,
+            "clicks": 584,
+            "lpv": 100
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 33.98,
+            "impressions": 12291,
+            "reach": 4514,
+            "page_engagement": 4014,
+            "clicks": 605,
+            "lpv": 113
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 37.51,
+            "impressions": 14797,
+            "reach": 6110,
+            "page_engagement": 5156,
+            "clicks": 722,
+            "lpv": 144
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 27.41,
+            "impressions": 10570,
+            "reach": 4551,
+            "page_engagement": 4027,
+            "clicks": 614,
+            "lpv": 140
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 39.16,
+            "impressions": 16019,
+            "reach": 6882,
+            "page_engagement": 6022,
+            "clicks": 855,
+            "lpv": 236
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 34.11,
+            "impressions": 14783,
+            "reach": 6212,
+            "page_engagement": 5321,
+            "clicks": 802,
+            "lpv": 179
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 33.92,
+            "impressions": 14394,
+            "reach": 5941,
+            "page_engagement": 5094,
+            "clicks": 761,
+            "lpv": 205
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 33.25,
+            "impressions": 14205,
+            "reach": 5409,
+            "page_engagement": 4948,
+            "clicks": 679,
+            "lpv": 171
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 178945,
+          "reach_window": 6882,
+          "clicks_window": 9868,
+          "lpv_window": 2171,
+          "page_eng_window": 64090,
+          "impressions_y": 14205,
+          "reach_y": 5409,
+          "clicks_y": 679,
+          "lpv_y": 171,
+          "page_eng_y": 4948
+        },
+        "budget": null,
+        "budget_structures": [
+          {
+            "year": 2026,
+            "name": "HANNAH",
+            "budget_annuale": 9000,
+            "ytd_spent": 4302.82,
+            "residuo": 4697.18,
+            "budget_pct": 47.8
+          },
+          {
+            "year": 2026,
+            "name": "PUNTEBIANCHE",
+            "budget_annuale": 11100,
+            "ytd_spent": 638.75,
+            "residuo": 10461.25,
+            "budget_pct": 5.8
+          }
+        ],
+        "meta_campaigns": [
+          {
+            "name": "AGHC | AON 75% | Hannah",
+            "spend": 219.87,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | AON 75% | Puntebianche",
+            "spend": 165.61,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO 25% | Hannah",
+            "spend": 71.79,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO 25% | Puntebianche",
+            "spend": 54.3,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "tiktok_campaigns": []
+      },
+      {
+        "id": "4666471140299701",
+        "name": "LIVATA",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=4666471140299701",
+        "ad_url_tiktok": null,
+        "has_tiktok": false,
+        "spend_y": 26.51,
+        "spend_window": 451.71,
+        "spend_window_meta": 451.71,
+        "spend_window_tiktok": 0,
+        "contatti_y": 0,
+        "active_days": 15,
+        "zero_days": 0,
+        "trend_pct": -19.11,
+        "trend_arrow": "↓",
+        "trend_label": "in calo",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 26,51 € (media 7gg 27,21 €, -2,6%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni LIVATA mantiene una traiettoria di crociera (-19% tra prima e seconda metà del periodo): 451,71 € di investimento distribuiti su 15 giorni effettivi di erogazione, a un ritmo medio di 30,11 € al giorno, con la giornata di massima erogazione di domenica a 37,04 €.</p><p>L'analisi della visibilità del periodo restituisce <strong>620.261 impression</strong> che hanno raggiunto <strong>48.679 persone uniche</strong>, <strong>300.866 interazioni</strong> con la pagina e <strong>8.194 click</strong> — di cui 661 con atterraggio sul sito. Il rapporto interazioni/impression del 48.5% colloca l'account <strong>sopra il benchmark di categoria</strong> per il segmento hospitality.</p><p>In uno scenario competitivo che continua a comprimere i margini di visibilità, mantenere questa cadenza significa preservare il presidio sui canali principali senza forzature: la base dati che stiamo costruendo nel periodo è quella su cui si fonderà la lettura della stagione, ed è coerente con il piano media concordato.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 33.96,
+            "impressions": 37285,
+            "reach": 26271,
+            "page_engagement": 17828,
+            "clicks": 763,
+            "lpv": 63
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 30.73,
+            "impressions": 35430,
+            "reach": 25059,
+            "page_engagement": 16476,
+            "clicks": 559,
+            "lpv": 76
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 32.49,
+            "impressions": 35364,
+            "reach": 26292,
+            "page_engagement": 16664,
+            "clicks": 513,
+            "lpv": 57
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 35.4,
+            "impressions": 39384,
+            "reach": 29050,
+            "page_engagement": 18008,
+            "clicks": 652,
+            "lpv": 83
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 37.04,
+            "impressions": 42152,
+            "reach": 32295,
+            "page_engagement": 20123,
+            "clicks": 651,
+            "lpv": 98
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 32.71,
+            "impressions": 40901,
+            "reach": 31311,
+            "page_engagement": 19099,
+            "clicks": 566,
+            "lpv": 76
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 32.39,
+            "impressions": 39301,
+            "reach": 30811,
+            "page_engagement": 18367,
+            "clicks": 514,
+            "lpv": 81
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 31.68,
+            "impressions": 39209,
+            "reach": 29348,
+            "page_engagement": 17616,
+            "clicks": 477,
+            "lpv": 63
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 30.09,
+            "impressions": 36235,
+            "reach": 27623,
+            "page_engagement": 15838,
+            "clicks": 443,
+            "lpv": 64
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 30.45,
+            "impressions": 44502,
+            "reach": 42607,
+            "page_engagement": 23062,
+            "clicks": 453
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 21.03,
+            "impressions": 39319,
+            "reach": 37174,
+            "page_engagement": 20728,
+            "clicks": 494
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 27.72,
+            "impressions": 52789,
+            "reach": 48679,
+            "page_engagement": 27047,
+            "clicks": 632
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 24.6,
+            "impressions": 44806,
+            "reach": 41182,
+            "page_engagement": 22785,
+            "clicks": 480
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 24.91,
+            "impressions": 45738,
+            "reach": 43212,
+            "page_engagement": 23219,
+            "clicks": 497
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 26.51,
+            "impressions": 47846,
+            "reach": 43482,
+            "page_engagement": 24006,
+            "clicks": 500
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 620261,
+          "reach_window": 48679,
+          "clicks_window": 8194,
+          "lpv_window": 661,
+          "page_eng_window": 300866,
+          "impressions_y": 47846,
+          "reach_y": 43482,
+          "clicks_y": 500,
+          "lpv_y": 0,
+          "page_eng_y": 24006
+        },
+        "budget": {
+          "year": 2026,
+          "name": null,
+          "budget_annuale": 20000,
+          "ytd_spent": 0.0,
+          "residuo": 20000.0,
+          "budget_pct": 0.0
+        },
+        "budget_structures": null,
+        "meta_campaigns": [
+          {
+            "name": "AGHC | AON | Hotel Livata",
+            "spend": 382.44,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO | Hotel Livata | Natale",
+            "spend": 69.27,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "tiktok_campaigns": []
+      },
+      {
+        "id": "821188209852436",
+        "name": "MARCELLA ROYAL + TERRAZZA FLAVIA",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=821188209852436",
+        "ad_url_tiktok": "https://ads.tiktok.com/i18n/dashboard?aadvid=7499093699838607377",
+        "has_tiktok": true,
+        "spend_y": 21.7,
+        "spend_window": 320.32,
+        "spend_window_meta": 320.32,
+        "spend_window_tiktok": 0,
+        "contatti_y": 0,
+        "active_days": 15,
+        "zero_days": 0,
+        "trend_pct": 59.55,
+        "trend_arrow": "↑",
+        "trend_label": "in crescita",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 21,70 € (media 7gg 26,45 €, -18,0%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni MARCELLA ROYAL + TERRAZZA FLAVIA accelera in modo netto: la spesa della seconda metà del periodo cresce del 60% rispetto alla prima, portando il totale a 320,32 € con un ritmo medio di 21,35 € al giorno, con la giornata di massima erogazione di martedì a 38,43 €.</p><p>L'analisi della visibilità del periodo restituisce <strong>206.929 impression</strong> che hanno raggiunto <strong>8.832 persone uniche</strong>, <strong>42.949 interazioni</strong> con la pagina e <strong>6.553 click</strong> — di cui 3.877 con atterraggio sul sito. Il rapporto interazioni/impression del 20.8% colloca l'account <strong>sopra il benchmark di categoria</strong> per il segmento hospitality. Nel periodo è stato presidiato il solo canale Meta, con TikTok in stand-by.</p><p>L'accelerazione in corso va monitorata in chiave CPM e frequency: in questa fase di pressione competitiva crescente, la sostenibilità della curva si misura sulla capacità di rinnovare l'asset creativo prima che il pubblico si saturi e i costi d'asta inizino a salire più rapidamente dei volumi.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 8.8,
+            "impressions": 3981,
+            "reach": 1073,
+            "page_engagement": 1314,
+            "clicks": 47,
+            "lpv": 21
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 14.29,
+            "impressions": 5448,
+            "reach": 2603,
+            "page_engagement": 716,
+            "clicks": 114,
+            "lpv": 37
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 13.21,
+            "impressions": 6531,
+            "reach": 3599,
+            "page_engagement": 1381,
+            "clicks": 105,
+            "lpv": 27
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 7.51,
+            "impressions": 3729,
+            "reach": 1430,
+            "page_engagement": 838,
+            "clicks": 76,
+            "lpv": 33
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 17.54,
+            "impressions": 7263,
+            "reach": 2692,
+            "page_engagement": 2487,
+            "clicks": 147,
+            "lpv": 65
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 13.67,
+            "impressions": 6495,
+            "reach": 2187,
+            "page_engagement": 2199,
+            "clicks": 99,
+            "lpv": 48
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 38.43,
+            "impressions": 23732,
+            "reach": 7787,
+            "page_engagement": 3421,
+            "clicks": 863,
+            "lpv": 524
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 33.09,
+            "impressions": 18416,
+            "reach": 5500,
+            "page_engagement": 3542,
+            "clicks": 717,
+            "lpv": 445
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 25.23,
+            "impressions": 14893,
+            "reach": 5131,
+            "page_engagement": 2211,
+            "clicks": 559,
+            "lpv": 359
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 33.93,
+            "impressions": 23858,
+            "reach": 6811,
+            "page_engagement": 3961,
+            "clicks": 713,
+            "lpv": 399
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 18.0,
+            "impressions": 12834,
+            "reach": 5305,
+            "page_engagement": 2684,
+            "clicks": 437,
+            "lpv": 285
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 26.51,
+            "impressions": 21598,
+            "reach": 8367,
+            "page_engagement": 5201,
+            "clicks": 776,
+            "lpv": 469
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 24.74,
+            "impressions": 21712,
+            "reach": 8832,
+            "page_engagement": 4631,
+            "clicks": 670,
+            "lpv": 388
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 23.67,
+            "impressions": 18843,
+            "reach": 7451,
+            "page_engagement": 4224,
+            "clicks": 667,
+            "lpv": 422
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 21.7,
+            "impressions": 17596,
+            "reach": 6765,
+            "page_engagement": 4139,
+            "clicks": 563,
+            "lpv": 355
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 206929,
+          "reach_window": 8832,
+          "clicks_window": 6553,
+          "lpv_window": 3877,
+          "page_eng_window": 42949,
+          "impressions_y": 17596,
+          "reach_y": 6765,
+          "clicks_y": 563,
+          "lpv_y": 355,
+          "page_eng_y": 4139
+        },
+        "budget": null,
+        "budget_structures": [
+          {
+            "year": 2026,
+            "name": "MARCELLA ROYAL",
+            "budget_annuale": 14400,
+            "ytd_spent": 3082.93,
+            "residuo": 11317.07,
+            "budget_pct": 21.4
+          },
+          {
+            "year": 2026,
+            "name": "TERRAZZA FLAVIA",
+            "budget_annuale": 7500,
+            "ytd_spent": 2650.2,
+            "residuo": 4849.8,
+            "budget_pct": 35.3
+          }
+        ],
+        "meta_campaigns": [
+          {
+            "name": "AGHC | TRAFFICO | Terrazza Flavia | Menù di Capodanno",
+            "spend": 91.25,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | AON 75% | Terrazza Flavia",
+            "spend": 71.77,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | AON 75% | Marcella Royal",
+            "spend": 70.03,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO | Terrazza Flavia | Menù di Natale",
+            "spend": 39.84,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO 25% | Marcella Royal",
+            "spend": 23.92,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO 25% | Terrazza Flavia",
+            "spend": 23.51,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "tiktok_campaigns": []
+      },
+      {
+        "id": "1489903155429629",
+        "name": "CASTELLO",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=1489903155429629",
+        "ad_url_tiktok": null,
+        "has_tiktok": false,
+        "spend_y": 19.03,
+        "spend_window": 288.61,
+        "spend_window_meta": 288.61,
+        "spend_window_tiktok": 0,
+        "contatti_y": 0,
+        "active_days": 15,
+        "zero_days": 0,
+        "trend_pct": -1.2,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 19,03 € (media 7gg 19,15 €, -0,6%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni CASTELLO mantiene una traiettoria di crociera (-1% tra prima e seconda metà del periodo): 288,61 € di investimento distribuiti su 15 giorni effettivi di erogazione, a un ritmo medio di 19,24 € al giorno, con la giornata di massima erogazione di domenica a 27,60 €.</p><p>L'analisi della visibilità del periodo restituisce <strong>69.196 impression</strong> che hanno raggiunto <strong>3.866 persone uniche</strong>, <strong>19.801 interazioni</strong> con la pagina e <strong>3.859 click</strong> — di cui 987 con atterraggio sul sito. Il rapporto interazioni/impression del 28.6% colloca l'account <strong>sopra il benchmark di categoria</strong> per il segmento hospitality.</p><p>In uno scenario competitivo che continua a comprimere i margini di visibilità, mantenere questa cadenza significa preservare il presidio sui canali principali senza forzature: la base dati che stiamo costruendo nel periodo è quella su cui si fonderà la lettura della stagione, ed è coerente con il piano media concordato.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 15.59,
+            "impressions": 4450,
+            "reach": 2111,
+            "page_engagement": 1404,
+            "clicks": 302,
+            "lpv": 62
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 21.04,
+            "impressions": 3739,
+            "reach": 2321,
+            "page_engagement": 1223,
+            "clicks": 288,
+            "lpv": 90
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 18.32,
+            "impressions": 3420,
+            "reach": 1964,
+            "page_engagement": 654,
+            "clicks": 158,
+            "lpv": 20
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 17.77,
+            "impressions": 3439,
+            "reach": 2291,
+            "page_engagement": 619,
+            "clicks": 144,
+            "lpv": 40
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 27.6,
+            "impressions": 5081,
+            "reach": 2876,
+            "page_engagement": 1653,
+            "clicks": 345,
+            "lpv": 85
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 17.78,
+            "impressions": 4133,
+            "reach": 2416,
+            "page_engagement": 1276,
+            "clicks": 241,
+            "lpv": 73
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 17.45,
+            "impressions": 3656,
+            "reach": 1955,
+            "page_engagement": 1070,
+            "clicks": 174,
+            "lpv": 39
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 19.68,
+            "impressions": 4580,
+            "reach": 2713,
+            "page_engagement": 1443,
+            "clicks": 281,
+            "lpv": 85
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 18.75,
+            "impressions": 4450,
+            "reach": 2489,
+            "page_engagement": 1154,
+            "clicks": 234,
+            "lpv": 72
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 19.03,
+            "impressions": 4507,
+            "reach": 2347,
+            "page_engagement": 1408,
+            "clicks": 251,
+            "lpv": 78
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 14.63,
+            "impressions": 3446,
+            "reach": 1725,
+            "page_engagement": 1194,
+            "clicks": 219,
+            "lpv": 48
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 23.6,
+            "impressions": 6611,
+            "reach": 3344,
+            "page_engagement": 2290,
+            "clicks": 411,
+            "lpv": 118
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 19.92,
+            "impressions": 5967,
+            "reach": 2833,
+            "page_engagement": 1896,
+            "clicks": 328,
+            "lpv": 84
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 18.42,
+            "impressions": 4825,
+            "reach": 2560,
+            "page_engagement": 1499,
+            "clicks": 249,
+            "lpv": 52
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 19.03,
+            "impressions": 6892,
+            "reach": 3866,
+            "page_engagement": 1018,
+            "clicks": 234,
+            "lpv": 41
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 69196,
+          "reach_window": 3866,
+          "clicks_window": 3859,
+          "lpv_window": 987,
+          "page_eng_window": 19801,
+          "impressions_y": 6892,
+          "reach_y": 3866,
+          "clicks_y": 234,
+          "lpv_y": 41,
+          "page_eng_y": 1018
+        },
+        "budget": {
+          "year": 2026,
+          "name": null,
+          "budget_annuale": 8000,
+          "ytd_spent": 3414.41,
+          "residuo": 4585.59,
+          "budget_pct": 42.7
+        },
+        "budget_structures": null,
+        "meta_campaigns": [
+          {
+            "name": "AGHC | AON 75% | Hotel Castello",
+            "spend": 215.55,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO 25% | Hotel Castello",
+            "spend": 73.06,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "tiktok_campaigns": []
+      },
+      {
+        "id": "217115315497718",
+        "name": "HEMANAIRE",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=217115315497718",
+        "ad_url_tiktok": null,
+        "has_tiktok": false,
+        "spend_y": 0,
+        "spend_window": 133.62,
+        "spend_window_meta": 133.62,
+        "spend_window_tiktok": 0,
+        "contatti_y": 0,
+        "active_days": 4,
+        "zero_days": 0,
+        "trend_pct": -29.22,
+        "trend_arrow": "↓",
+        "trend_label": "in calo",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        },
+        "rational": "<p>Negli ultimi 4 giorni HEMANAIRE attraversa una fase di raffreddamento: la spesa della seconda metà scende del 29% rispetto alla prima, chiudendo il periodo a 133,62 € totali con una media di 33,41 € al giorno, con la giornata di massima erogazione di mercoledì a 40,82 €.</p><p>L'analisi della visibilità del periodo restituisce <strong>120.205 impression</strong> che hanno raggiunto <strong>39.168 persone uniche</strong>, <strong>1.802 interazioni</strong> con la pagina e <strong>1.527 click</strong> — di cui 1.119 con atterraggio sul sito. Il rapporto interazioni/impression del 1.5% segnala <strong>spazio di miglioramento</strong> sull'efficacia del messaggio.</p><p>La contrazione dei volumi richiede un'analisi di scenario: il calo di 29% nella seconda metà del periodo evidenzia una perdita di presenza nelle aste che, se prolungata, rischia di erodere la visibilità organica costruita nelle settimane precedenti.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 40.82,
+            "impressions": 48207,
+            "reach": 39168,
+            "page_engagement": 674,
+            "clicks": 455,
+            "lpv": 311
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 37.42,
+            "impressions": 29019,
+            "reach": 20500,
+            "page_engagement": 443,
+            "clicks": 404,
+            "lpv": 318
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 37.84,
+            "impressions": 28350,
+            "reach": 19467,
+            "page_engagement": 473,
+            "clicks": 455,
+            "lpv": 335
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 17.54,
+            "impressions": 14629,
+            "reach": 10865,
+            "page_engagement": 212,
+            "clicks": 213,
+            "lpv": 155
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 0
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 120205,
+          "reach_window": 39168,
+          "clicks_window": 1527,
+          "lpv_window": 1119,
+          "page_eng_window": 1802,
+          "impressions_y": 0,
+          "reach_y": 0,
+          "clicks_y": 0,
+          "lpv_y": 0,
+          "page_eng_y": 0
+        },
+        "budget": {
+          "year": 2026,
+          "name": null,
+          "budget_annuale": 15000,
+          "ytd_spent": 3798.47,
+          "residuo": 11201.53,
+          "budget_pct": 25.3
+        },
+        "budget_structures": null,
+        "meta_campaigns": [
+          {
+            "name": "AGHC | Capodanno | Hemanaire",
+            "spend": 66.75,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | AON 75% | Hemanaire",
+            "spend": 51.09,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO 25% | Hemanaire",
+            "spend": 15.78,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "tiktok_campaigns": []
+      },
+      {
+        "id": "1353024533007038",
+        "name": "VILLA MILIANI",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=1353024533007038",
+        "ad_url_tiktok": null,
+        "has_tiktok": false,
+        "spend_y": 7.08,
+        "spend_window": 107.44,
+        "spend_window_meta": 107.44,
+        "spend_window_tiktok": 0,
+        "contatti_y": 0,
+        "active_days": 15,
+        "zero_days": 0,
+        "trend_pct": -4.71,
+        "trend_arrow": "→",
+        "trend_label": "stabile",
+        "status": {
+          "color": "green",
+          "label": "In linea",
+          "reason": "Spesi 7,08 € (media 7gg 6,99 €, +1,3%)"
+        },
+        "rational": "<p>Negli ultimi 15 giorni VILLA MILIANI mantiene una traiettoria di crociera (-5% tra prima e seconda metà del periodo): 107,44 € di investimento distribuiti su 15 giorni effettivi di erogazione, a un ritmo medio di 7,16 € al giorno, con la giornata di massima erogazione di domenica a 9,41 €.</p><p>L'analisi della visibilità del periodo restituisce <strong>28.243 impression</strong> che hanno raggiunto <strong>2.447 persone uniche</strong>, <strong>4.172 interazioni</strong> con la pagina e <strong>1.108 click</strong> — di cui 267 con atterraggio sul sito. Il rapporto interazioni/impression del 14.8% si colloca <strong>in linea con il benchmark</strong> di settore.</p><p>In uno scenario competitivo che continua a comprimere i margini di visibilità, mantenere questa cadenza significa preservare il presidio sui canali principali senza forzature: la base dati che stiamo costruendo nel periodo è quella su cui si fonderà la lettura della stagione, ed è coerente con il piano media concordato.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 7.37,
+            "impressions": 1618,
+            "reach": 1026,
+            "page_engagement": 326,
+            "clicks": 93,
+            "lpv": 25
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 8.3,
+            "impressions": 1799,
+            "reach": 1205,
+            "page_engagement": 283,
+            "clicks": 74,
+            "lpv": 20
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 7.31,
+            "impressions": 1292,
+            "reach": 779,
+            "page_engagement": 258,
+            "clicks": 77,
+            "lpv": 16
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 4.51,
+            "impressions": 1377,
+            "reach": 979,
+            "page_engagement": 196,
+            "clicks": 33,
+            "lpv": 6
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 9.41,
+            "impressions": 1456,
+            "reach": 840,
+            "page_engagement": 323,
+            "clicks": 74,
+            "lpv": 16
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 8.41,
+            "impressions": 1926,
+            "reach": 1086,
+            "page_engagement": 247,
+            "clicks": 101,
+            "lpv": 22
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 6.12,
+            "impressions": 1307,
+            "reach": 683,
+            "page_engagement": 202,
+            "clicks": 71,
+            "lpv": 18
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 7.1,
+            "impressions": 1372,
+            "reach": 717,
+            "page_engagement": 206,
+            "clicks": 61,
+            "lpv": 15
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 5.99,
+            "impressions": 1889,
+            "reach": 1341,
+            "page_engagement": 243,
+            "clicks": 56,
+            "lpv": 19
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 7.23,
+            "impressions": 2058,
+            "reach": 1547,
+            "page_engagement": 301,
+            "clicks": 67,
+            "lpv": 12
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 4.64,
+            "impressions": 1571,
+            "reach": 1073,
+            "page_engagement": 211,
+            "clicks": 52,
+            "lpv": 15
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 9.2,
+            "impressions": 3394,
+            "reach": 2447,
+            "page_engagement": 359,
+            "clicks": 110,
+            "lpv": 30
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 7.6,
+            "impressions": 2321,
+            "reach": 1578,
+            "page_engagement": 293,
+            "clicks": 87,
+            "lpv": 19
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 7.17,
+            "impressions": 2031,
+            "reach": 1353,
+            "page_engagement": 404,
+            "clicks": 80,
+            "lpv": 17
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 7.08,
+            "impressions": 2832,
+            "reach": 1951,
+            "page_engagement": 320,
+            "clicks": 72,
+            "lpv": 17
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 28243,
+          "reach_window": 2447,
+          "clicks_window": 1108,
+          "lpv_window": 267,
+          "page_eng_window": 4172,
+          "impressions_y": 2832,
+          "reach_y": 1951,
+          "clicks_y": 72,
+          "lpv_y": 17,
+          "page_eng_y": 320
+        },
+        "budget": {
+          "year": 2026,
+          "name": null,
+          "budget_annuale": 12000,
+          "ytd_spent": 5496.38,
+          "residuo": 6503.62,
+          "budget_pct": 45.8
+        },
+        "budget_structures": null,
+        "meta_campaigns": [
+          {
+            "name": "AGHC | AON 75% | Villa Miliani",
+            "spend": 74.64,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO 25% | Villa Miliani",
+            "spend": 32.8,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "tiktok_campaigns": []
+      },
+      {
+        "id": "1372615496521110",
+        "name": "MAGARI ESTATES",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=1372615496521110",
+        "ad_url_tiktok": null,
+        "has_tiktok": false,
+        "spend_y": 44.07,
+        "spend_window": 44.07,
+        "spend_window_meta": 44.07,
+        "spend_window_tiktok": 0,
+        "contatti_y": 0,
+        "active_days": 1,
+        "zero_days": 0,
+        "trend_pct": null,
+        "trend_arrow": "—",
+        "trend_label": "n/d",
+        "status": {
+          "color": "green",
+          "label": "Attivo",
+          "reason": "Spesi 44,07 € (no storico per confronto)"
+        },
+        "rational": "<p>Negli ultimi 1 giorni MAGARI ESTATES mantiene una traiettoria di crociera: 44,07 € di investimento distribuiti su 1 giorni effettivi di erogazione, a un ritmo medio di 44,07 € al giorno, con la giornata di massima erogazione di mercoledì a 44,07 €.</p><p>L'analisi della visibilità del periodo restituisce <strong>28.020 impression</strong> che hanno raggiunto <strong>20.736 persone uniche</strong>, <strong>9.255 interazioni</strong> con la pagina e <strong>339 click</strong> — di cui 70 con atterraggio sul sito. Il rapporto interazioni/impression del 33.0% colloca l'account <strong>sopra il benchmark di categoria</strong> per il segmento hospitality.</p><p>In uno scenario competitivo che continua a comprimere i margini di visibilità, mantenere questa cadenza significa preservare il presidio sui canali principali senza forzature: la base dati che stiamo costruendo nel periodo è quella su cui si fonderà la lettura della stagione, ed è coerente con il piano media concordato.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 44.07,
+            "impressions": 28020,
+            "reach": 20736,
+            "page_engagement": 9255,
+            "clicks": 339,
+            "lpv": 70
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 28020,
+          "reach_window": 20736,
+          "clicks_window": 339,
+          "lpv_window": 70,
+          "page_eng_window": 9255,
+          "impressions_y": 28020,
+          "reach_y": 20736,
+          "clicks_y": 339,
+          "lpv_y": 70,
+          "page_eng_y": 9255
+        },
+        "budget": {
+          "year": 2026,
+          "name": null,
+          "budget_annuale": 24600,
+          "ytd_spent": 4006.12,
+          "residuo": 20593.88,
+          "budget_pct": 16.3
+        },
+        "budget_structures": null,
+        "meta_campaigns": [
+          {
+            "name": "AGHC | AON 75% | Magari Estates",
+            "spend": 34.4,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          },
+          {
+            "name": "AGHC | TRAFFICO 25% | Magari Estates",
+            "spend": 9.67,
+            "lead": 0,
+            "cpl": null,
+            "active": true,
+            "status": "ACTIVE"
+          }
+        ],
+        "tiktok_campaigns": []
+      },
+      {
+        "id": "1312718426033158",
+        "name": "ACCENTODI + ADESSO",
+        "ad_url_meta": "https://business.facebook.com/adsmanager/manage/campaigns?act=1312718426033158",
+        "ad_url_tiktok": null,
+        "has_tiktok": false,
+        "spend_y": 0,
+        "spend_window": 0,
+        "spend_window_meta": 0,
+        "spend_window_tiktok": 0,
+        "contatti_y": 0,
+        "active_days": 0,
+        "zero_days": 0,
+        "trend_pct": null,
+        "trend_arrow": "—",
+        "trend_label": "n/d",
+        "status": {
+          "color": "gray",
+          "label": "Inattivo",
+          "reason": "Nessuna spesa rilevante negli ultimi 8 giorni"
+        },
+        "rational": "<p>Nelle ultime due settimane ACCENTODI + ADESSO è rimasto fermo: nessuna spesa sull'account, con la riserva di budget tenuta integra per le finestre commerciali successive.</p><p>Sul piano dei volumi il periodo si è mosso su un ritmo medio di 0,00 € giornalieri, senza picchi di esposizione fuori scala.</p><p>Lo scenario è di attesa controllata: la riserva di budget intatta diventa la leva per la prossima apertura stagionale, dove la concentrazione del fuoco su finestre di domanda mirate permetterà di massimizzare il rendimento di ogni euro investito.</p>",
+        "series": [
+          {
+            "date": "2026-12-16",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-17",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-18",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-19",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-20",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-21",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-22",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-23",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-24",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-25",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-26",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-27",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-28",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-29",
+            "spend": 0
+          },
+          {
+            "date": "2026-12-30",
+            "spend": 0
+          }
+        ],
+        "window_days": 15,
+        "vanity": {
+          "impressions_window": 0,
+          "reach_window": 0,
+          "clicks_window": 0,
+          "lpv_window": 0,
+          "page_eng_window": 0,
+          "impressions_y": 0,
+          "reach_y": 0,
+          "clicks_y": 0,
+          "lpv_y": 0,
+          "page_eng_y": 0
+        },
+        "budget": {
+          "year": 2026,
+          "name": null,
+          "budget_annuale": 4800,
+          "ytd_spent": 2492.92,
+          "residuo": 2307.08,
+          "budget_pct": 51.9
+        },
+        "budget_structures": null,
+        "meta_campaigns": [],
+        "tiktok_campaigns": []
+      }
+    ],
+    "recap": "Ciao a tutti,\necco l'andamento delle campagne AGHC negli ultimi 15 giorni:\n\n📊 Spending totale: 6.428,99 € · 13/15 clienti attivi ieri\n👁  Visualizzazioni: 3.387.948 · 🖱  Click: 75.522 · 🌐  Visite landing: 21.365\n⚠️  Alert da analizzare: 3 critici · 2 da monitorare (dettagli in dashboard)\n\nDashboard live: https://advfmosca.github.io/dashboard-di-controllo/#aghc\n\nPer qualsiasi info sono a disposizione! :)"
+  },
+  "other_roster": {
+    "reference_date": "2026-12-30",
+    "window_days": 15,
+    "accounts": [
+      {
+        "account_id": "433491253104777",
+        "account_name": "B612 Ads",
+        "spend_y": 36.89,
+        "spend_window_15d": 572.76,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=433491253104777"
+      },
+      {
+        "account_id": "256796067397229",
+        "account_name": "Scintille di futuro",
+        "spend_y": 47.51,
+        "spend_window_15d": 569.42,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=256796067397229"
+      },
+      {
+        "account_id": "970009549230769",
+        "account_name": "Royal Court Hotel Roma",
+        "spend_y": 28.32,
+        "spend_window_15d": 432.04,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=970009549230769"
+      },
+      {
+        "account_id": "1695132911866990",
+        "account_name": "CIA ADV",
+        "spend_y": 14.47,
+        "spend_window_15d": 256.9,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1695132911866990"
+      },
+      {
+        "account_id": "1588725295419832",
+        "account_name": "NEW ADS // NILO",
+        "spend_y": 0.0,
+        "spend_window_15d": 0,
+        "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1588725295419832"
+      }
+    ],
+    "total_count": 5,
+    "total_spend_window": 1831.12
+  }
+}
