@@ -12,7 +12,7 @@
   "2": {
    "name": "build_validazione",
    "status": "done",
-   "at": "2027-01-01 13:05",
+   "at": "2027-01-01 13:33",
    "notes": [
     "8A-5 warn Hotel Della Piana: confronto Meta mom, configurazione yoy (fallback dichiarato)",
     "8A-8 warn Livata: cambio di targeting da confermare: meta geo Lazio 40.2→82.7",
@@ -26,22 +26,96 @@
   "3": {
    "name": "rational",
    "status": "done",
-   "at": "2027-01-01 13:05",
+   "at": "2027-01-01 13:33",
    "notes": [
     "rational validati per tutte le strutture"
    ]
   },
   "4": {
    "name": "pubblicazione_dati",
-   "status": "pending"
+   "status": "done",
+   "at": "2027-01-01 13:06",
+   "notes": [
+    "push: True",
+    "verifica remota: {\"month_label\": \"Dicembre 2026\", \"history_as_of\": \"2026-12\", \"mismatch\": [], \"roster_ok\": true, \"ok\": true}"
+   ]
   },
   "5": {
    "name": "deck_adv",
-   "status": "pending"
+   "status": "done",
+   "at": "2027-01-01 13:11",
+   "notes": [
+    "16 deck generati e verificati (8B)"
+   ]
   },
   "6": {
    "name": "inserimento_team",
-   "status": "pending"
+   "status": "failed",
+   "at": "2027-01-01 13:30",
+   "notes": [
+    "8C-1 error Altafiumara Resort: 'Meta Advertising' presente 0 volte, attese 1",
+    "8C-5 warn Altafiumara Resort: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Altafiumara Resort: valori del dato validato assenti nel deck del team: REACH_IG_ATT=46.483, REACH_FB_ATT=159.305",
+    "8C-4 error Altafiumara Resort: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-1 error Hotel Castello: 'Meta Advertising' presente 0 volte, attese 1",
+    "8C-5 warn Hotel Castello: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Hotel Castello: valori del dato validato assenti nel deck del team: REACH_IG_ATT=39.814, REACH_FB_ATT=54.203",
+    "8C-4 error Hotel Castello: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-1 error Hotel Della Piana: 'Meta Advertising' presente 0 volte, attese 1",
+    "8C-5 warn Hotel Della Piana: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Hotel Della Piana: valori del dato validato assenti nel deck del team: REACH_IG_ATT=38.617, REACH_FB_ATT=37.712",
+    "8C-4 error Hotel Della Piana: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-1 error Hannah Hotels: 'Meta Advertising' presente 0 volte, attese 1",
+    "8C-5 warn Hannah Hotels: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Hannah Hotels: valori del dato validato assenti nel deck del team: BUDGET_PRE=308,94 €, REACH_IG_ATT=38.631, REACH_FB_ATT=40.180",
+    "8C-4 error Hannah Hotels: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-1 error Puntebianche Resort: 'Meta Advertising' presente 0 volte, attese 1",
+    "8C-5 warn Puntebianche Resort: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Puntebianche Resort: valori del dato validato assenti nel deck del team: REACH_IG_ATT=62.679, REACH_FB_ATT=61.344",
+    "8C-4 error Puntebianche Resort: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-1 error Hemanaire: 'Meta Advertising' presente 0 volte, attese 1",
+    "8C-5 warn Hemanaire: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Hemanaire: valori del dato validato assenti nel deck del team: REACH_IG_ATT=145.331, REACH_FB_ATT=254.920",
+    "8C-4 error Hemanaire: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-1 error Livata: 'Meta Advertising' presente 0 volte, attese 1",
+    "8C-5 warn Livata: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Livata: valori del dato validato assenti nel deck del team: REACH_IG_ATT=21.957, REACH_FB_ATT=380.711",
+    "8C-4 error Livata: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-1 error Hotel Lunetta: 'Meta Advertising' presente 0 volte, attese 1",
+    "8C-5 warn Hotel Lunetta: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Hotel Lunetta: valori del dato validato assenti nel deck del team: BUDGET_PRE=276,10 €, REACH_IG_ATT=337.309, REACH_FB_ATT=276.799",
+    "8C-4 error Hotel Lunetta: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-1 error Magari Estates: 'Meta Advertising' presente 0 volte, attese 1",
+    "8C-5 warn Magari Estates: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Magari Estates: valori del dato validato assenti nel deck del team: REACH_IG_ATT=39.004, REACH_FB_ATT=16.106",
+    "8C-4 error Magari Estates: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-1 error Marcella Royal Hotel: 'Meta Advertising' presente 0 volte, attese 2",
+    "8C-5 warn Marcella Royal Hotel: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Marcella Royal Hotel: valori del dato validato assenti nel deck del team: BUDGET_PRE=130,75 €, REACH_IG_ATT=37.301, REACH_FB_ATT=50.806",
+    "8C-4 error Marcella Royal Hotel: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-4 error Terrazza Flavia: valori del dato validato assenti nel deck del team: BUDGET_PRE=446,39 €, REACH_IG_ATT=39.447, REACH_FB_ATT=113.042",
+    "8C-4 error Terrazza Flavia: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-1 error Mare Hotel: 'Meta Advertising' presente 0 volte, attese 1",
+    "8C-5 warn Mare Hotel: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Mare Hotel: valori del dato validato assenti nel deck del team: BUDGET_PRE=680,41 €, REACH_IG_ATT=76.017, REACH_FB_ATT=83.874",
+    "8C-4 error Mare Hotel: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-1 error Tenuta Montemagno Relais: 'Meta Advertising' presente 0 volte, attese 1",
+    "8C-5 warn Tenuta Montemagno Relais: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Tenuta Montemagno Relais: valori del dato validato assenti nel deck del team: REACH_IG_ATT=174.066, REACH_FB_ATT=309.701",
+    "8C-4 error Tenuta Montemagno Relais: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-1 error Villa Ermellina: 'Meta Advertising' presente 0 volte, attese 1",
+    "8C-5 warn Villa Ermellina: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Villa Ermellina: valori del dato validato assenti nel deck del team: REACH_IG_ATT=265.080, REACH_FB_ATT=467.117",
+    "8C-4 error Villa Ermellina: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-1 error Villa Giada: 'Meta Advertising' presente 0 volte, attese 1",
+    "8C-5 warn Villa Giada: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Villa Giada: valori del dato validato assenti nel deck del team: REACH_IG_ATT=41.074, REACH_FB_ATT=108.269",
+    "8C-4 error Villa Giada: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire",
+    "8C-1 error Villa Miliani: 'Meta Advertising' presente 0 volte, attese 1",
+    "8C-5 warn Villa Miliani: voce 'Social media ed Advertising' assente dall'indice",
+    "8C-4 error Villa Miliani: valori del dato validato assenti nel deck del team: REACH_IG_ATT=18.747, REACH_FB_ATT=25.539",
+    "8C-4 error Villa Miliani: RATIONAL_META nel deck del team diverso da quello validato: blocco advertising da sostituire"
+   ]
   },
   "7": {
    "name": "chiusura",
