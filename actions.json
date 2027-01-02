@@ -1,18 +1,7 @@
 {
-  "generated_at": "2027-01-01T04:14:58.794318",
-  "reference_date": "2026-12-31",
+  "generated_at": "2027-01-02T04:15:16.401957",
+  "reference_date": "2027-01-01",
   "actions": [
-    {
-      "type": "high_spending",
-      "priority": "high",
-      "title": "🔴 Hotel Rivamare Jesolo · spesa anomala alta",
-      "platform": "Google",
-      "account_id": "718-909-9456",
-      "ad_url": "https://ads.google.com/aw/campaigns?__c=7189099456",
-      "details": "Spesa 78,59 € ieri vs media 7gg 57,27 € (+37,2%)",
-      "reference_date": "2026-12-31",
-      "reference_date_label": "31 dic 2026"
-    },
     {
       "type": "high_spending",
       "priority": "high",
@@ -20,20 +9,83 @@
       "platform": "Meta",
       "account_id": "1506205527775161",
       "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=1506205527775161",
-      "details": "Spesa 61,13 € ieri vs media 7gg 42,62 € (+43,4%)",
-      "reference_date": "2026-12-31",
-      "reference_date_label": "31 dic 2026"
+      "details": "Spesa 83,74 € ieri vs media 7gg 47,12 € (+77,7%)",
+      "reference_date": "2027-01-01",
+      "reference_date_label": "1 gen 2027"
+    },
+    {
+      "type": "high_spending",
+      "priority": "high",
+      "title": "🔴 Hotel Rivamare Jesolo · spesa anomala alta",
+      "platform": "Google",
+      "account_id": "718-909-9456",
+      "ad_url": "https://ads.google.com/aw/campaigns?__c=7189099456",
+      "details": "Spesa 77,20 € ieri vs media 7gg 57,37 € (+34,6%)",
+      "reference_date": "2027-01-01",
+      "reference_date_label": "1 gen 2027"
+    },
+    {
+      "type": "new_fermo",
+      "priority": "high",
+      "title": "⚫ Hotel Mauritius-ADV · nuovo account fermo",
+      "platform": "Meta",
+      "account_id": "574208703469432",
+      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=574208703469432",
+      "details": "Spending 0 ieri, media 7gg precedente 18,94 €. Da verificare.",
+      "reference_date": "2027-01-01",
+      "reference_date_label": "1 gen 2027"
+    },
+    {
+      "type": "new_fermo",
+      "priority": "high",
+      "title": "⚫ Hotel Mauritius · nuovo account fermo",
+      "platform": "Google",
+      "account_id": "678-286-7092",
+      "ad_url": "https://ads.google.com/aw/campaigns?__c=6782867092",
+      "details": "Spending 0 ieri, media 7gg precedente 17,49 €. Da verificare.",
+      "reference_date": "2027-01-01",
+      "reference_date_label": "1 gen 2027"
     },
     {
       "type": "spending_anomaly",
       "priority": "high",
-      "title": "Alert spending — 31/12/2026",
-      "details": "0 zero + 5 high",
-      "reference_date": "2026-12-31",
-      "reference_date_label": "31 dic 2026",
+      "title": "Alert spending — 01/01/2027",
+      "details": "2 zero + 12 high",
+      "reference_date": "2027-01-01",
+      "reference_date_label": "1 gen 2027",
       "slack_target": "C0B2RE5KSHG",
-      "slack_template": ":rotating_light: *Check spending — 31/12/2026*\n*Top alert:*\n• :fire: Ciccio + Sorriso ADV (Meta) — 90,81 € (-28,9%)\n• :fire: Hotel Rivamare Jesolo (Google) — 78,59 € (+37,2%)\n• :fire: Hotel Albatros NEW (Google) — 74,36 € (-21,3%)\n_+ 2 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2026-12-31|:link: Apri dashboard →>",
+      "slack_template": ":rotating_light: *Check spending — 01/01/2027*\n*Top alert:*\n• :zap: Hotel Mauritius-ADV (Meta) — 0,00 € (storico 18,94 €) · _Causa da verificare_\n• :zap: Hotel Mauritius (Google) — 0,00 € (storico 17,49 €) · _Causa da verificare_\n• :fire: Ciccio + Sorriso ADV (Meta) — 131,66 € (+4,3%)\n_+ 11 altri alert sulla dashboard_\n\n<https://advfmosca.github.io/dashboard-di-controllo/?section=spending&date=2027-01-01|:link: Apri dashboard →>",
       "skip_if_quiet": false
+    },
+    {
+      "type": "bf_fermo",
+      "priority": "high",
+      "title": "⚫ Bee Family MAURITIUS — nuovo fermo",
+      "source": "Meta",
+      "client_name": "MAURITIUS",
+      "ad_url": "https://business.facebook.com/adsmanager/manage/campaigns?act=574208703469432",
+      "details": "spend_y=0, prev7=132,57 €",
+      "reference_date": "2027-01-01",
+      "reference_date_label": "1 gen 2027",
+      "slack_target": "U0B0P0N7A2U",
+      "slack_template": "⚫ *Bee Family — MAURITIUS (Meta)*: nuovo fermo\nSpending ieri: 0,00 € · Media 7gg precedente: 132,57 €\n<https://business.facebook.com/adsmanager/manage/campaigns?act=574208703469432|Apri account →>",
+      "skip_if_quiet": false,
+      "severity": "high"
+    },
+    {
+      "type": "bf_fermo",
+      "priority": "high",
+      "title": "⚫ Bee Family MAURITIUS — nuovo fermo",
+      "source": "Google",
+      "client_name": "MAURITIUS",
+      "ad_url": "https://ads.google.com/aw/campaigns?__c=6782867092",
+      "details": "spend_y=0, prev7=122,45 €",
+      "reference_date": "2027-01-01",
+      "reference_date_label": "1 gen 2027",
+      "slack_target": "U0B0P0N7A2U",
+      "slack_template": "⚫ *Bee Family — MAURITIUS (Google)*: nuovo fermo\nSpending ieri: 0,00 € · Media 7gg precedente: 122,45 €\n<https://ads.google.com/aw/campaigns?__c=6782867092|Apri account →>",
+      "skip_if_quiet": false,
+      "severity": "high"
     }
   ]
 }
